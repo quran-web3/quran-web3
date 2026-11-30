@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://quranweb3.pages.dev/assets/media/icon.png" alt="QuranWeb3 symbol" width="64" height="64" />
+<img src="https://quranweb3.org/assets/media/icon.png" alt="QuranWeb3 symbol" width="64" height="64" />
 
 # QuranWeb3
 
@@ -23,7 +23,7 @@ Built through curiosity, one iteration at a time.
   <img alt="IPFS delivery planned" src="https://img.shields.io/badge/Delivery-IPFS%20planned-8c522d?style=flat-square" />
 </p>
 
-**[Project website (preview)](https://quranweb3.pages.dev/)** · **[Development Journal](https://quranweb3.pages.dev/blog/category/development-journal/)** · **[LinkedIn](https://www.linkedin.com/in/quran-web3/)**
+**[Official Website](https://quranweb3.org/)** · **[Blog](https://quranweb3.org/blog/)** · **[Development Journal](https://quranweb3.org/blog/category/development-journal/)** · **[LinkedIn](https://www.linkedin.com/in/quran-web3/)**
 
 [The Project](#the-project) · [The Experience](#the-experience) · [Languages](#languages) · [Architecture](#how-it-is-built) · [The Journey](#the-journey)
 
@@ -39,7 +39,7 @@ Today, it brings together reading, recitation, translation, introductory learnin
 
 The aim is simple: to help people access, explore, and return to the Quran whenever they need it. Technology is there to support that purpose, not to become the center of it.
 
-> **Release status:** The first official production release, v1.0, is being prepared. The features described below reflect the application under development and local testing. Earlier public demos may not include them, and the planned production endpoints are not yet presented as live.
+> **Release status:** The official multilingual website and blog launched on November 30, 2026. The Quran web application (v1.0) is still being prepared for its first official production release. The application features described below reflect development and local testing; earlier public demos may not include them.
 
 <div align="center">
 
@@ -83,7 +83,7 @@ The editor works in the browser. Personal background images are processed locall
 
 An original beginner-oriented module with six levels and 36 lessons, starting with letters and vowel marks and gradually introducing words and sentences. Practice at your own pace, with locally saved lesson progress.
 
-The audio examples are being prepared using human recordings. This module focuses on basic reading of vocalized Arabic script and selected mushaf signs, not a complete Quran recitation or Tajweed course. Qualified teachers remain essential for learning accurate recitation.
+The audio examples are being prepared using synthesized speech, with each recording manually reviewed for clarity and pronunciation. This module focuses on basic reading of vocalized Arabic script and selected mushaf signs, not a complete Quran recitation or Tajweed course. Qualified teachers remain essential for learning accurate recitation.
 
 ### 🔖 Make it yours
 
@@ -125,7 +125,7 @@ Earlier versions relied on Quran.com APIs. The current data pipeline prepares co
 | **Reading resources** | Structured JSON and static assets |
 | **Data loading** | Selected translation editions and relevant Hizb or Rub portions, as required by the reader |
 | **Personal data** | Browser storage with JSON backup and restore |
-| **Landing & blog** | Jekyll, GitHub, Cloudflare Pages |
+| **Landing & blog** | Jekyll, GitHub, Cloudflare Pages · [quranweb3.org](https://quranweb3.org/) |
 | **Application delivery** | Planned 4EVERLAND deployment and content-addressed IPFS distribution |
 
 A large library does not have to mean a large download on every visit. The reader is designed to request relevant portions of its data rather than the entire collection at once.
@@ -150,8 +150,8 @@ A large library does not have to mean a large download on every visit. The reade
 
 | Destination | Role | Current status |
 | --- | --- | --- |
-| [quranweb3.pages.dev](https://quranweb3.pages.dev/) | Multilingual project website and blog | Preview |
-| `quranweb3.org` | Official project website | Planned production domain |
+| [quranweb3.org](https://quranweb3.org/) | Official multilingual project website and blog | Live since November 30, 2026 |
+| `quranweb3.pages.dev` | Former preview address | Redirects to the official website |
 | `app.quranweb3.org` | Official Quran web application | Planned production domain |
 | `quranweb3.unstoppable` | Optional Web3 entry point | Gateway/browser support and setup required |
 
@@ -169,22 +169,24 @@ A few moments from the development diary:
 | --- | --- |
 | **It started with curiosity.** | A small experiment in decentralized publishing turned into a Quran website. |
 | **One Python script became many.** | Moving away from live API dependency turned out to involve rather a lot of data preparation. |
-| **Time to grab a microphone.** | Synthesized voices did not quite work for the Arabic lessons. Human recordings it is. |
+| **Time to grab a microphone.** | Early synthesized voices did not quite work for the Arabic lessons. The audio now goes through a more careful production and manual review process. |
 | **The final patch. Again.** | Apparently, a final patch can have several final patches of its own. |
 | **One Friday afternoon...** | After Friday prayers, I looked at Solace and thought, “It feels a little empty.” Somehow, it ended up with an entire image editor. |
 | **Maybe it's time to stop adding things.** | The next step is to finish the remaining work and get v1.0 ready. |
+| **A home of its own.** | On November 30, 2026, the multilingual project website went live at quranweb3.org. |
 
-More of the story lives in **Behind QuranWeb3** on the [project website](https://quranweb3.pages.dev/) and in the [Development Journal](https://quranweb3.pages.dev/blog/category/development-journal/).
+More of the story lives in **Behind QuranWeb3** on the [project website](https://quranweb3.org/) and in the [Development Journal](https://quranweb3.org/blog/category/development-journal/).
 
 ### The road to v1.0
 
 - [x] Core reader and personal reading features implemented.
 - [x] Annual Khatm program, Learn lesson content, and Solace image editor implemented.
 - [x] Independent core-data pipeline and multilingual project website prepared.
+- [x] Launch the official multilingual website and blog.
 - [ ] Complete and review the Learn audio recordings.
 - [ ] Consolidate the final source and verify a full production rebuild.
 - [ ] Complete release QA, test deployment exclusions, and verify IPFS delivery.
-- [ ] Activate the production domains and publish v1.0.
+- [ ] Activate the application production domain and publish v1.0.
 
 The checked items describe implementation milestones, not a claim that all production testing has been completed.
 
@@ -202,8 +204,9 @@ Third-party Quran texts, translations, tafsir, recordings, and other resources r
 | --- | --- |
 | **GitHub** | [github.com/quran-web3](https://github.com/quran-web3) — development presence and project history |
 | **LinkedIn** | [linkedin.com/in/quran-web3](https://www.linkedin.com/in/quran-web3/) — project updates |
-| **Website** | [quranweb3.pages.dev](https://quranweb3.pages.dev/) — current landing preview |
-| **Earlier website** | [quran-web3.github.io](https://quran-web3.github.io/) — historical project website |
+| **Website** | [quranweb3.org](https://quranweb3.org/) — official multilingual project website |
+| **Blog** | [quranweb3.org/blog/](https://quranweb3.org/blog/) — articles and development journal |
+| **Earlier website** | [quran-web3.github.io](https://quran-web3.github.io/) — historical project address |
 
 ---
 
