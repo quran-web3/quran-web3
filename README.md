@@ -35,7 +35,7 @@ Built through curiosity, one iteration at a time.
 
 ## The Project
 
-QuranWeb3 started in 2023 as a personal experiment in web publishing and decentralized technology. Somewhere along the way, it became a Quran website I genuinely wanted to use myself.
+Quran Web3 started in 2023 as a personal experiment in web publishing and decentralized technology. Somewhere along the way, it became a Quran website I genuinely wanted to use myself.
 
 Today, it brings together reading, recitation, translation, introductory learning, personal reading routines, and a little room for creativity — without making an account a prerequisite for the experience.
 
@@ -116,7 +116,7 @@ Interface localization is separate from the availability of Quran translation ed
 
 ### A static application with independently prepared data
 
-QuranWeb3 favors ordinary web technologies: HTML, CSS, vanilla JavaScript, and static data. Python scripts prepare the reading assets separately from the frontend.
+Quran Web3 favors ordinary web technologies: HTML, CSS, vanilla JavaScript, and static data. Python scripts prepare the reading assets separately from the frontend.
 
 Earlier versions relied on Quran.com APIs. The current data pipeline prepares core reading resources using QUL, QuranEnc, and EveryAyah resources, reducing the need for live external API requests during reading. These resources remain attributable to their respective contributors and rights holders.
 
@@ -177,7 +177,7 @@ A few moments from the development diary:
 | **Maybe it's time to stop adding things.** | The next step is to finish the remaining work and get v1.0 ready. |
 | **A home of its own.** | On November 30, 2026, the multilingual project website went live at quranweb3.org. |
 
-More of the story lives in **Behind QuranWeb3** on the [project website](https://quranweb3.org/) and in the [Development Journal](https://quranweb3.org/blog/category/development-journal/).
+More of the story lives in **Behind Quran Web3** on the [project website](https://quranweb3.org/) and in the [Development Journal](https://quranweb3.org/blog/category/development-journal/).
 
 ### The road to v1.0
 
@@ -194,7 +194,7 @@ The checked items describe implementation milestones, not a claim that all produ
 
 ## Acknowledgements
 
-QuranWeb3 benefits from the work of scholars, Quran publishers, translators, reciters, data contributors, and developers who make Quran resources accessible.
+Quran Web3 benefits from the work of scholars, Quran publishers, translators, reciters, data contributors, and developers who make Quran resources accessible.
 
 Special appreciation goes to the teams and contributors behind Quran.com and Quran Foundation, QUL (Quranic Universal Library), QuranEnc, and EveryAyah, whose resources and work have supported the project's development at different stages.
 
@@ -214,7 +214,7 @@ Third-party Quran texts, translations, tafsir, recordings, and other resources r
 
 <div align="center">
 
-### QuranWeb3
+### Quran Web3
 
 **Read · Reflect · Learn · Continue**
 
