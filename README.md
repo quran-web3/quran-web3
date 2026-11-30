@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://quranweb3.org/assets/media/icon.png" alt="QuranWeb3 symbol" width="64" height="64" />
-
-# QuranWeb3
+<p align="center">
+  <img src="https://github.com/quran-web3/quran-web3/blob/main/logo.png" alt="QuranWeb3" width="320" />
+</p>
 
 <p align="center">
   <img src="https://github.com/quran-web3/quran-web3/blob/main/bismillah.png" alt="Bismillahirrahmanirrahim" width="520" />
