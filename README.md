@@ -4,7 +4,9 @@
 
 # QuranWeb3
 
-<p lang="ar" dir="rtl">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/quran-web3/quran-web3/main/assets/media/bismillah.png" alt="Bismillahirrahmanirrahim" width="520" />
+</p>
 
 ### The Quran on the Decentralized Web
 
