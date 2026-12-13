@@ -41,7 +41,7 @@ Today, it brings together reading, recitation, translation, reflection, introduc
 
 The aim is simple: to help people access, explore, and return to the Quran whenever they need it. Technology is there to support that purpose, not to become the center of it.
 
-> **Release status:** The official multilingual website and blog launched on November 30, 2026. The Quran web application has reached its v1.0 feature and design freeze and is being prepared for its first official production release. Audio integration, validation, independent audit, production build checks, and IPFS verification remain ahead. The application features described below reflect the intended v1.0 scope and local development; earlier public demos may not include them.
+> **Release status:** The official multilingual website and blog launched on November 30, 2026. The Quran web application reached its v1.0 Feature & Design Lock on December 13, 2026 and is being prepared for its first official production release. Audio integration, recitation validation, independent audit, production build checks, IPFS verification and MASTER Integrity Lock remain ahead. The features described below reflect the locked v1.0 feature scope; they are not a claim of completed production testing or an official application release. Earlier public demos may not include them.
 
 <div align="center">
 
@@ -80,10 +80,11 @@ Explore selected Quranic verses through eight curated themes: Anxiety & Worry, S
 Create images with Quranic verses for personal reflection, education, and sharing. Start with a curated verse in Find Your Solace or choose a verse directly from the Quran Reader’s mushaf-page mode.
 
 - 40 built-in backgrounds: 20 Modern and 20 Classic, with an option to use your own.
-- Adjustable Arabic text, translation, and verse reference; optional Quran Web3 watermark.
-- Square, portrait, landscape, and custom image sizes, with PNG export and an option for a transparent background.
+- Six Arabic fonts and four translation fonts, with adjustable Arabic text, translation and verse reference; optional Quran Web3 watermark.
+- Square, portrait, landscape and custom image sizes, with PNG export and an option for a transparent background.
+- Save editable projects, then reopen and refine them through **My Gallery** in **My Data**. Exporting a PNG does not require saving a project.
 
-The editor works in the browser. Personal background images are processed on your device rather than uploaded to a Quran Web3 server. Choose suitable backgrounds and use the Quranic text and its reference respectfully.
+The editor works in the browser. Image processing and personal backgrounds stay on your device; saved projects are stored locally in IndexedDB. Choose suitable backgrounds and use the Quranic text and its reference respectfully.
 
 ### 🔤 Learn to Read Arabic
 
@@ -93,15 +94,16 @@ Audio examples are being prepared using synthesized speech and are subject to ma
 
 ### 🔖 Make it yours
 
-**My Data** brings together your bookmarks, personal notes, reading history, saved reading and learning progress, and preferences. **Backup & Restore** lets you export and restore supported personal data without creating an account.
+**My Data** brings together your bookmarks, personal notes, Recently Read (up to nine entries), reading and learning progress, preferences, and **My Gallery**. **Backup & Restore** provides separate backups for supported personal data and saved visual projects, without an account.
 
 | Your reading experience | Your personal data |
 | --- | --- |
 | No account required | Stored in your browser |
-| Reading and learning progress | Export and restore supported data with a JSON backup |
-| Three visual themes | No centralized account database for personal reading data |
+| Reading and learning progress, bookmarks, notes and preferences | Export and restore supported personal data with a JSON backup |
+| Editable designs in My Gallery | Stored locally in IndexedDB; separate ZIP backup and restore |
+| Three visual themes | No centralized account database for personal reading data or saved designs |
 
-Browser storage is specific to the browser and site address. Back up your progress before clearing site data or moving to another browser or domain. Keep your backup files private, and restore only backups you trust.
+Browser storage is specific to the browser and site address. Back up both your supported personal data and your gallery projects before clearing site data or moving to another browser or domain. A JSON personal-data backup does not include the gallery; keep the ZIP backup separately. Keep your backup files private, and restore only backups you trust.
 
 The application does not maintain a central account database for personal reading data. However, hosting providers, IPFS gateways, and other infrastructure services may process ordinary technical request information independently.
 
@@ -138,6 +140,8 @@ The application is designed for content-addressed distribution through IPFS, so 
 | **Fonts & libraries** | Self-contained application assets |
 | **Data loading** | Selected translation editions and relevant Hizb or Rub portions, as required by the reader |
 | **Personal data** | Browser storage with JSON Backup & Restore |
+| **My Gallery** | Local IndexedDB with separate ZIP Backup & Restore |
+| **Image creation** | On-device processing and PNG export |
 | **Landing & blog** | Jekyll, GitHub, Cloudflare Pages · [quranweb3.org](https://quranweb3.org/) |
 | **Application distribution** | Planned content-addressed IPFS releases |
 
@@ -155,10 +159,10 @@ A large library does not have to mean a large download on every visit. The reade
         Cloudflare Pages                   IPFS (planned)
                │                                 │
      Discover the project            Read · Reflect · Create · Learn
-     Development journal                 Personal reading progress
+     Development journal                 Personal reading & gallery
                                                  │
                                           Browser storage
-                                          JSON Backup & Restore
+                                          JSON + ZIP backups
 ```
 
 | Destination | Role | Current status |
@@ -191,6 +195,8 @@ A few moments from the development diary:
 | **A bookmark, not a deadline.** | The yearly reading plan needed to follow the reader, not the calendar. A digital bookmark made that possible. |
 | **Personal, without a profile.** | After countless small decisions, the idea behind Quran Web3 became easier to put into words: personal, without a profile; private, without an account. |
 | **Maybe this time, the feature freeze is real.** | One more round of responsive layouts, typography, icons, and small details. The first release is getting closer. |
+| **Just one more thing. Again.** | The little image editor grew into a personal creative workspace, with more typography choices, editable projects, a local gallery and its own backup system. |
+| **Feature & Design Lock.** | On December 13, 2026, v1.0 reached its feature and design lock after another round of typography, attribution, editorial refinements and visual polishing. Verification, integrity and delivery remain ahead. |
 
 More of the story lives in **Behind Quran Web3** on the [project website](https://quranweb3.org/) and in the [Development Journal](https://quranweb3.org/blog/category/development-journal/).
 
@@ -198,8 +204,8 @@ More of the story lives in **Behind Quran Web3** on the [project website](https:
 
 - [x] Launch the official multilingual website and blog.
 - [x] Implement the self-contained Quran data pipeline.
-- [x] Complete v1.0 feature development and design freeze.
-- [x] Align the public website with the final v1.0 feature scope.
+- [x] Complete v1.0 Feature & Design Lock.
+- [ ] Deploy the final public website and documentation alignment.
 - [ ] Complete Learn audio production, review, and integration.
 - [ ] Validate Quran recitation audio.
 - [ ] Complete the independent application audit.
@@ -215,7 +221,13 @@ Quran Web3 benefits from the work of scholars, Quran publishers, translators, re
 
 Special appreciation goes to the teams and contributors behind Quran.com and Quran Foundation, QUL (Quranic Universal Library), QuranEnc, and EveryAyah, whose resources and work have supported the project's development at different stages.
 
+We also acknowledge the font contributors behind Scheherazade New (SIL Global), Sofia Sans (the Sofia Sans Project Authors), me-Quran (Meor Ridzuan), the KFGQPC Uthmanic font, and Amiri Quran (the Amiri Quran Project Authors). Surah Name V1 is distributed via [Quran.ws](https://fonts.quran.ws/fonts/surah-name-v1/), whose catalogue identifies its license as KFGQPC (King Fahd Glorious Quran Printing Complex). Verse Image Studio additionally uses Noto fonts (the Noto Project Authors and Adobe for CJK), Lateef (SIL Global), Cormorant Upright (Christian Thalmann and the Cormorant Project Authors), and Dancing Script (the Dancing Script Project Authors). The bundled Studio font directory contains the original SIL Open Font License notices; acknowledgement does not imply unrestricted redistribution rights.
+
 Third-party Quran texts, translations, tafsir, recordings, and other resources remain associated with their respective sources and rights holders. Edition-specific credits and further acknowledgements are provided in the application documentation. No endorsement or formal affiliation with these organizations is implied.
+
+## Support Quran Web3
+
+Support is entirely voluntary. Reading, learning, creating images and managing personal data do not require an account or contribution. Once an application snapshot is published, those who choose to help with IPFS co-hosting can use the root CID and guidance on the [official website](https://quranweb3.org/#co-hosting).
 
 ## Project Presence
 
