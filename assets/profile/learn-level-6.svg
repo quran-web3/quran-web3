@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="224" viewBox="0 0 160 224" role="img" aria-labelledby="cover-title">
+  <title id="cover-title">Level 6 · Everyday Reading and Mushaf Signs</title>
+  <defs>
+    <linearGradient id="binding" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#A18DB6"/>
+      <stop offset="1" stop-color="#6D5A86"/>
+    </linearGradient>
+    <pattern id="paper-lines" width="8" height="8" patternUnits="userSpaceOnUse">
+      <path d="M0 7.5h8" stroke="#6D5A86" stroke-width=".45" opacity=".12"/>
+    </pattern>
+  </defs>
+  <rect x="6" y="6" width="148" height="212" rx="12" fill="#6D5A86"/>
+  <rect x="9" y="9" width="142" height="206" rx="10" fill="url(#binding)" stroke="#DACBEA" stroke-opacity=".55"/>
+  <path d="M19 19v184" stroke="#DACBEA" stroke-opacity=".46"/>
+  <path d="M141 56c-18-3-29-16-33-35m33 46c-25-4-40-20-44-46M33 191c38 8 74 5 105-10" fill="none" stroke="#DACBEA" stroke-opacity=".38"/>
+  <rect x="22" y="20" width="22" height="33" rx="5" fill="#DACBEA"/>
+  <path d="M37 28c-7-5-12 1-12 9 0 7 3 9 7 9 8 0 8-12 0-12-3 0-5 2-6 4" fill="none" stroke="#6D5A86" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M36 111a48 48 0 0 1 96 0v55H36z" fill="#F5EFF9" stroke="#DACBEA" stroke-width="2"/>
+  <path d="M42 111a42 42 0 0 1 84 0v49H42z" fill="url(#paper-lines)" stroke="#6D5A86" stroke-opacity=".24"/>
+  <g color="#6D5A86" style="--paper:#F5EFF9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M52 104c13-4 22-3 33 3 11-6 20-7 33-3v39c-13-4-22-3-33 3-11-6-20-7-33-3z" stroke-width="3.2"/>
+    <path d="M85 108v37M60 116c7-2 13-1 18 2m-18 6c7-2 13-1 18 2m-18 6c7-2 13-1 18 2m14-16c5-3 11-4 18-2m-18 10c5-3 11-4 18-2" opacity=".72" stroke-width="2.2"/>
+    <path d="M96 134h9" stroke-width="2.4"/>
+    <circle cx="112" cy="133" r="2.2" stroke="none" fill="currentColor"/>
+  </g>
+  <path d="M70 180h28" stroke="#DACBEA" stroke-opacity=".8" stroke-linecap="round"/>
+</svg>

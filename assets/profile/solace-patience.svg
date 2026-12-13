@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+    <defs>
+        <linearGradient id="paper" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#faf0df"/>
+            <stop offset="1" stop-color="#e8c79a"/>
+        </linearGradient>
+    </defs>
+    <rect width="240" height="240" fill="#faf0df"/>
+    <path d="M0 165 Q38 143 80 165 T166 169 T240 154 V240 H0Z" fill="#e8c79a" opacity=".42"/>
+    <path d="M0 191 Q53 165 103 190 T190 182 T240 176 V240 H0Z" fill="url(#paper)" opacity=".75"/>
+    <g fill="none" stroke="#694b36" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 184 C46 176 58 163 83 173 L96 181 C107 187 132 187 145 180 C162 171 183 168 199 175 L228 184"/><ellipse cx="120" cy="56" rx="45" ry="8"/><ellipse cx="120" cy="183" rx="45" ry="8"/><path d="M81 60 C80 88 95 104 115 118 Q120 122 115 127 C94 141 81 157 81 179 M159 60 C160 88 145 104 125 118 Q120 122 125 127 C146 141 159 157 159 179"/><path d="M92 89 Q120 96 148 89 C141 102 131 112 120 118 C110 112 99 103 92 89Z M91 175 Q104 158 120 156 Q136 158 149 175Z" fill="#dbad6e" stroke="none"/><path d="M120 127V153" stroke-width="2"/>
+    </g>
+</svg>
