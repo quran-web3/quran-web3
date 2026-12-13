@@ -1,186 +1,223 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../assets/profile/logo-dark.png">
-  <img src="../logo.png" alt="Quran Web3" width="320">
-</picture>
+<p align="center">
+  <img src="https://github.com/quran-web3/quran-web3/blob/main/logo.png" alt="Quran Web3" width="320" />
+</p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../assets/profile/bismillah-dark.png">
-  <img src="../bismillah.png" alt="Bismillahirrahmanirrahim" width="480">
-</picture>
-
-[English](../README.md) · [Bahasa Indonesia](README.id.md) · [Français](README.fr.md) · [Español](README.es.md) · [Русский](README.ru.md) · [Português](README.pt.md)  
-[Deutsch](README.de.md) · [简体中文](README.zh.md) · [日本語](README.ja.md) · **한국어** · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md)
+<p align="center">
+  <img src="https://github.com/quran-web3/quran-web3/blob/main/bismillah.png" alt="Bismillahirrahmanirrahim" width="520" />
+</p>
 
 ### 프로필 없이, 나만의 읽기.<br />계정 없이, 프라이빗하게.
 
 **프라이빗 • 개인적 • 오래도록 지속되도록 설계됨**
 
-Quran Web3는 브라우저에서 꾸란을 읽고, 낭송을 듣고, 의미를 살펴볼 수 있는 독립 프로젝트입니다.
+꾸란을 읽고 배우기 위한 독립 프로젝트입니다.<br />
+호기심에서 시작해 한 걸음씩.
 
-*호기심에서 시작해 한 걸음씩.*
+<p>
+  <img alt="Project status: preparing v1.0" src="https://img.shields.io/badge/Status-Preparing%20v1.0-1f7a4a?style=flat-square" />
+  <img alt="Since 2023" src="https://img.shields.io/badge/Since-2023-304057?style=flat-square" />
+  <img alt="Independent project" src="https://img.shields.io/badge/Project-Independent-304057?style=flat-square" />
+  <br />
+  <img alt="12 interface languages" src="https://img.shields.io/badge/Languages-12-535fd7?style=flat-square" />
+  <img alt="Vanilla JavaScript" src="https://img.shields.io/badge/Frontend-Vanilla%20JS-535fd7?style=flat-square" />
+  <img alt="IPFS delivery planned" src="https://img.shields.io/badge/Delivery-IPFS%20planned-8c522d?style=flat-square" />
+</p>
 
-**출시 준비 중 v1.0**
+**[공식 웹사이트](https://quranweb3.org/)** · **[블로그](https://quranweb3.org/blog/)** · **[개발 일지](https://quranweb3.org/blog/category/development-journal/)** · **[LinkedIn](https://www.linkedin.com/in/quran-web3/)**
 
-[공식 웹사이트](https://quranweb3.org/ko/) · [블로그](https://quranweb3.org/ko/blog/) · [개발 일지](https://quranweb3.org/ko/blog/category/development-journal/) · [LinkedIn](https://www.linkedin.com/in/quran-web3/)
+[English](../README.md) · [Bahasa Indonesia](README.id.md) · [Français](README.fr.md) · [Español](README.es.md) · [Русский](README.ru.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [简体中文](README.zh.md) · [日本語](README.ja.md) · **한국어** · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md)
+
+[프로젝트 소개](#qw3-project) · [이용 경험](#qw3-experience) · [언어](#qw3-languages) · [기술 구성](#qw3-architecture) · [개발 여정](#qw3-journey)
 
 </div>
 
 ---
 
+<a name="qw3-project"></a>
+
 ## 프로젝트 소개
 
-Quran Web3는 2023년 웹에 무언가를 발행해 보는 개인 실험에서 시작했습니다. 지금은 일상에서 꾸란을 펼치고 읽던 곳으로 돌아가기 쉽게 돕는 프로젝트가 되었습니다.
+Quran Web3는 2023년 웹 퍼블리싱과 탈중앙화 기술을 시험해 보는 개인적인 실험에서 시작했습니다. 그 과정에서 제가 정말 직접 사용하고 싶은 꾸란 웹사이트가 되었습니다.
 
-Quran Web3는 자체 완결형 웹 구조를 사용하고 IPFS를 통한 배포를 고려해 설계되었습니다. 기술이 아닌 꾸란 자체에 집중하기 위해서입니다.
+오늘날 이 프로젝트는 읽기, 낭송, 번역, 성찰, 기초 학습, 개인적인 읽기 습관과 작은 창작 공간을 하나로 모았습니다. 이를 이용하기 위해 계정이나 개인 프로필을 만들 필요는 없습니다.
 
-> 공식 웹사이트와 블로그는 2026년 11월 30일에 공개되었습니다. v1.0 앱은 2026년 12월 13일에 기능과 디자인을 확정(Feature & Design Lock)했으며 첫 공식 프로덕션 출시를 준비 중입니다. 아래 내용은 확정된 기능 범위이며 프로덕션 테스트가 완료되었다는 뜻은 아닙니다. 이전 공개 데모와 다를 수 있습니다.
+목표는 단순합니다. 사람들이 필요할 때 꾸란을 접하고, 탐구하고, 다시 돌아올 수 있도록 돕는 것입니다. 기술은 그 목적을 지원하기 위한 것이지, 중심이 되기 위한 것이 아닙니다.
+
+> **출시 상태:** 공식 다국어 웹사이트와 블로그는 2026년 11월 30일 공개되었습니다. 꾸란 웹 애플리케이션 v1.0은 2026년 12월 13일 기능과 디자인 확정(Feature & Design Lock)에 도달했으며, 첫 공식 프로덕션 출시를 준비 중입니다. 오디오 통합, 꾸란 낭송 검증, 독립 감사, 프로덕션 빌드 점검, IPFS 검증과 MASTER Integrity Lock은 아직 남아 있습니다. 아래 기능은 확정된 v1.0의 범위를 나타내며, 프로덕션 테스트 완료나 앱의 공식 출시를 의미하지 않습니다. 이전 공개 데모에는 해당 기능이 없을 수 있습니다.
+
+<div align="center">
 
 | **6,236** | **114** | **604** | **12** |
 | :---: | :---: | :---: | :---: |
 | 구절 | 수라 | 무스하프 페이지 | 인터페이스 언어 |
 
+</div>
+
+<a name="qw3-experience"></a>
+
 ## 이용 경험
 
-### 꾸란 읽기 앱
+### 📖 읽고 이해하기
 
-무스하프 페이지 또는 수라 단위로 읽을 수 있습니다.
+| 기능 | 할 수 있는 일 |
+| --- | --- |
+| **꾸란 리더** | 무스하프 페이지 또는 수라 단위로 읽고, 페이지·수라·주즈·구절로 이동하거나 읽을 위치를 검색합니다. |
+| **아랍어 표시** | 표준 우스마니 문자, 색으로 구분한 타즈위드 또는 단어별 탐색을 선택합니다. |
+| **번역과 타프시르** | 번역판을 선택하고, 제공되는 각주와 Al-Mukhtasar 타프시르를 읽습니다. |
+| **낭송** | 꾸란 낭송을 듣고 선호하는 낭송자를 선택하며, 구절 반복 기능으로 집중해서 연습합니다. |
+| **읽기 설정** | 글자 크기를 조절하고 라이트, 다크, 세피아 테마를 선택하며, 아랍어만 읽고 싶을 때 번역문을 숨깁니다. |
 
-<p align="center">
-  <img src="../assets/profile/reader-illustration.png" alt="꾸란 읽기 앱" width="360">
-</p>
+### 🗓️ 읽기를 습관으로 만들기
 
-- **무스하프 페이지 보기** — 무스하프의 익숙한 604페이지 구분에 따라 읽을 수 있습니다. 필요하면 원하는 구절로 바로 이동하세요.
-- **탐색 및 검색** — 페이지, 수라, 주즈, 개별 구절로 이동하거나 검색으로 원하는 꾸란 본문을 찾아보세요.
-- **낭송 및 구절 반복** — 제공되는 낭송을 듣고 선택한 구절을 자기 속도에 맞춰 반복해서 들어 보세요.
-- **번역과 단어별 뜻** — 제공되는 번역을 읽고 아랍어 본문 옆에서 단어별 뜻을 확인하세요.
-- **타즈위드 표시** — 색깔로 구분된 표시를 보며 낭송 규칙을 살펴보세요. 낭송에 도움이 필요하면 자격을 갖춘 선생님에게 배우세요.
-- **타프시르 Al-Mukhtasar** — Al-Mukhtasar의 간결한 주석을 열어 구절의 맥락을 더 자세히 살펴보세요.
+**1년 동안 읽는 꾸란** — 365개 부분으로 나눈 개인적인 읽기 여정입니다. 디지털 책갈피는 책갈피 위치의 부분을 완료로 표시할 때만 앞으로 이동합니다. 책갈피를 움직이지 않고 어느 부분이든 둘러보거나 다시 읽을 수 있습니다. 달력은 안내일 뿐 제약이 아닙니다.
 
-낭송자를 선택하고 제공되는 번역 각주를 확인하며 아랍어 본문과 번역의 글자 크기를 조절할 수 있습니다. 표준 우스마니 표기, 색상으로 구분한 타즈위드 안내, 단어별 읽기를 선택하세요. 번역을 숨기고 아랍어만 읽을 수도 있습니다. 라이트, 다크, 세피아 테마를 제공합니다.
+**읽기 시작 / 계속 읽기** — 읽기를 시작하거나 마지막으로 저장된 읽기 위치로 돌아갑니다.
 
-### 일상에 맞는 읽기 습관.
+**오늘의 구절** — 꾸란을 열어 보는 작은 초대입니다. 선택된 구절을 문맥 속에서 읽을 수 있는 직접 링크를 제공합니다.
 
-**읽기 시작 / 계속 읽기** — 읽기를 시작하거나 마지막으로 읽은 위치에서 이어서 읽으세요.
+### 🌿 마음의 위안을 찾으세요
 
-**오늘의 구절** — 매일 잠깐씩 읽을 시간을 내 보세요. Quran Web3가 고른 오늘의 구절을 앞뒤 구절과 함께 읽을 수 있습니다.
+여덟 가지 주제로 엄선된 꾸란 구절을 탐구합니다: 불안 & 걱정, 슬픔 & 상실감, 인내 & 시련, 감사 & 기쁨, 분노 & 용서, 희망 & 신뢰, 평온 & 평안, 외로움 & 도움 구하기. 선택된 각 구절을 주변 구절과 함께 읽어 문맥을 더 깊이 이해하세요.
 
-### 1년 동안 읽는 꾸란
+### 🎨 꾸란 구절 이미지 스튜디오
 
-꾸란을 365개 분량으로 나누어 읽으세요. 디지털 책갈피는 현재 위치의 분량을 완료로 표시할 때만 이동합니다. 달력은 지침일 뿐 제약이 아닙니다.
+개인적인 성찰, 교육, 공유를 위한 꾸란 구절 이미지를 만듭니다. ‘마음의 위안을 찾으세요’의 엄선된 구절에서 시작하거나 꾸란 리더의 무스하프 페이지 모드에서 직접 구절을 선택할 수 있습니다.
 
-디지털 책갈피를 옮기지 않고 원하는 분량을 살펴보거나 다시 읽을 수 있습니다.
+- 기본 제공 배경 40종: 모던 20종, 클래식 20종이며 나만의 배경도 사용할 수 있습니다.
+- 아랍어 글꼴 6종과 번역문 글꼴 4종을 지원하며, 아랍어 본문·번역문·구절 참조를 조절할 수 있습니다. Quran Web3 워터마크는 선택 사항입니다.
+- 정사각형, 세로형, 가로형, 사용자 지정 이미지 크기와 PNG 내보내기, 투명 배경 옵션을 제공합니다.
+- 편집 가능한 프로젝트를 저장하고 **내 데이터**의 **내 갤러리**에서 다시 열어 다듬을 수 있습니다. PNG 내보내기에 프로젝트 저장은 필수가 아닙니다.
 
-### 마음의 위안을 찾으세요
+편집기는 브라우저에서 작동합니다. 이미지 처리와 개인 배경은 기기에 남으며, 저장된 프로젝트는 로컬 IndexedDB에 보관됩니다. 적절한 배경을 선택하고 꾸란 본문과 구절 참조를 존중하며 사용하세요.
 
-인내, 감사, 희망, 평안 등 감정과 관련된 8가지 주제로 엄선된 구절을 묵상하세요. 각 구절의 앞뒤 문맥도 살펴볼 수 있습니다.
+### 🔤 아랍 문자 읽기 배우기
 
-불안 & 걱정 · 슬픔 & 상실감 · 인내 & 시련 · 감사 & 기쁨 · 분노 & 용서 · 희망 & 신뢰 · 평온 & 평안 · 외로움 & 도움 구하기
+초보자를 위한 독자적인 모듈로 6단계와 36개 수업으로 구성됩니다. 문자와 모음 기호부터 시작해 점차 단어와 문장을 배웁니다. 자신의 속도로 연습할 수 있으며 수업 진행 상황은 로컬에 저장됩니다.
 
-<p align="center">
-  <img src="../assets/profile/solace-patience.svg" alt="인내 &amp; 시련" width="104">
-  <img src="../assets/profile/solace-hope.svg" alt="희망 &amp; 신뢰" width="104">
-  <img src="../assets/profile/solace-peace.svg" alt="평온 &amp; 평안" width="104">
-</p>
+합성 음성을 사용한 오디오 예시가 준비 중이며 첫 출시 통합 전 명료도와 발음을 수동으로 검토합니다. 이 모듈은 모음 기호가 있는 아랍 문자와 일부 무스하프 기호를 읽는 기초에 초점을 맞추며, 완전한 꾸란 낭송 또는 타즈위드 과정은 아닙니다. 정확한 낭송을 배우려면 자격을 갖춘 교사의 지도가 여전히 중요합니다.
 
-### 꾸란 구절 이미지 스튜디오
+### 🔖 나만의 읽기 경험
 
-묵상, 학습, 공유를 위한 꾸란 구절 이미지를 만들어 보세요. 엄선된 구절에서 시작하거나 무스하프 페이지 모드에서 직접 구절을 선택하세요. 내장 배경 40종(모던 20종, 클래식 20종), 나만의 배경 또는 투명 캔버스를 사용할 수 있습니다. 아랍어 글꼴 6종과 번역문 글꼴 4종 중 선택하고 본문, 번역, 구절 참조를 조절하며 Quran Web3 워터마크를 선택적으로 넣을 수 있습니다. 프로젝트 저장 없이 정사각형, 세로, 가로 또는 사용자 지정 크기의 PNG를 내보내세요. 다시 편집할 수 있는 프로젝트는 ‘내 갤러리’에 저장했다가 열 수 있습니다. 개인 배경과 이미지 처리는 기기 내에서 이루어집니다. 꾸란 본문과 구절 참조를 존중하며 사용해 주세요.
+**내 데이터**에는 북마크, 개인 메모, 최근 읽은 내용(최대 9개 항목), 읽기와 학습 진행 상황, 설정 및 **내 갤러리**가 모여 있습니다. **백업 및 복원**은 지원되는 개인 데이터와 저장된 이미지 프로젝트를 계정 없이 별도로 백업할 수 있게 합니다.
 
-<p align="center">
-  <img src="../assets/profile/studio-modern.webp" alt="꾸란 구절 이미지 스튜디오 · 01" width="168">
-  <img src="../assets/profile/studio-classic.png" alt="꾸란 구절 이미지 스튜디오 · 02" width="168">
-</p>
+| 나의 읽기 경험 | 나의 개인 데이터 |
+| --- | --- |
+| 계정 불필요 | 브라우저에 저장 |
+| 읽기와 학습 진행 상황, 북마크, 메모, 설정 | 지원되는 개인 데이터를 JSON 백업으로 내보내고 복원 |
+| 내 갤러리의 편집 가능한 작품 | 로컬 IndexedDB에 저장, 별도의 ZIP 백업 및 복원 |
+| 세 가지 시각 테마 | 개인 읽기 데이터나 저장한 작품을 위한 중앙 계정 데이터베이스 없음 |
 
-### 아랍 문자 읽기 배우기
+브라우저 저장소는 브라우저와 사이트 주소에 따라 달라집니다. 사이트 데이터를 삭제하거나 브라우저 또는 도메인을 변경하기 전에 지원되는 개인 데이터와 갤러리 프로젝트를 모두 백업하세요. 개인 데이터 JSON 백업에는 갤러리가 포함되지 않으므로 ZIP 백업을 따로 보관하세요. 백업 파일을 비공개로 보관하고 신뢰할 수 있는 백업만 복원하세요.
 
-독자적으로 개발한 초급 모듈은 6단계와 36개 레슨으로 구성되며 학습 진도는 로컬에 저장됩니다. 모음 기호가 붙은 아랍 문자와 일부 무스하프 기호의 기초 읽기를 다루며, 완전한 꾸란 낭송 또는 타즈위드 과정은 아닙니다. 정확한 낭송을 위해서는 자격을 갖춘 교사의 지도가 여전히 중요합니다.
+이 앱은 개인 읽기 데이터를 위한 중앙 계정 데이터베이스를 운영하지 않습니다. 다만 호스팅 제공업체, IPFS 게이트웨이 및 기타 인프라 서비스가 일반적인 기술 요청 정보를 독립적으로 처리할 수 있습니다.
 
-<p align="center">
-  <img src="../assets/profile/learn-level-1.svg" alt="아랍 문자 읽기 배우기 · 1" width="90">
-  <img src="../assets/profile/learn-level-6.svg" alt="아랍 문자 읽기 배우기 · 6" width="90">
-</p>
-
-합성 음성 예제를 준비하고 있으며 첫 출시 전 명료도와 발음을 수동으로 검토한 뒤 통합할 예정입니다.
-
-## 개인정보 보호와 개인 데이터
-
-계정을 만들지 않고도 주요 읽기 도구를 이용할 수 있습니다.
-
-**내 데이터** — ‘북마크’, ‘메모’, ‘최근 읽은 내용’(최대 9개), 읽기 및 학습 진도, 환경 설정과 편집 가능한 프로젝트를 관리하세요. 프로젝트는 ‘내 갤러리’의 로컬 IndexedDB에 저장됩니다. ‘백업 및 복원’에서 지원되는 개인 데이터는 JSON으로, 갤러리 프로젝트는 별도의 ZIP 파일로 내보내고 복원합니다. PNG를 내보내기 위해 프로젝트를 저장할 필요는 없습니다.
-
-브라우저 저장 공간은 브라우저와 사이트 주소에 종속됩니다. 사이트 데이터를 삭제하면 진행 상황과 프로젝트가 사라질 수 있습니다. 브라우저, 기기, 도메인을 변경하기 전에 두 종류의 백업을 보관하고, 백업은 비공개로 관리하며 신뢰할 수 있는 파일만 복원하세요. 읽기 데이터나 갤러리 프로젝트를 위한 중앙 계정 데이터베이스는 없지만 호스팅 및 게이트웨이 제공자는 일반적인 기술 요청 정보를 독립적으로 처리할 수 있습니다.
+<a name="qw3-languages"></a>
 
 ## 언어
 
-|  |  |  |
-| --- | --- | --- |
-| [English](../README.md) | [Bahasa Indonesia](README.id.md) | [Français](README.fr.md) |
-| [Español](README.es.md) | [Русский](README.ru.md) | [Português](README.pt.md) |
-| [Deutsch](README.de.md) | [简体中文](README.zh.md) | [日本語](README.ja.md) |
-| **한국어** | [हिन्दी](README.hi.md) | [বাংলা](README.bn.md) |
+인터페이스는 12개 언어를 지원하며 영어를 현지화의 기준 언어로 사용합니다.
 
-인터페이스 언어는 꾸란 번역판, 타프시르, 단어별 자료, 낭송자 및 학습 콘텐츠의 제공 범위와 별개입니다. 영어가 편집 원본입니다.
+| | | |
+| --- | --- | --- |
+| [English (`en`)](../README.md) | [Bahasa Indonesia (`id`)](README.id.md) | [Français (`fr`)](README.fr.md) |
+| [Español (`es`)](README.es.md) | [Русский (`ru`)](README.ru.md) | [Português (`pt`)](README.pt.md) |
+| [Deutsch (`de`)](README.de.md) | [简体中文 (`zh`)](README.zh.md) | [日本語 (`ja`)](README.ja.md) |
+| **한국어 (`ko`)** | [हिन्दी (`hi`)](README.hi.md) | [বাংলা (`bn`)](README.bn.md) |
+
+인터페이스의 현지화와 꾸란 번역판, 단어별 자료, 낭송자 및 학습 콘텐츠의 제공 범위는 별개입니다.
+
+<a name="qw3-architecture"></a>
 
 ## 기술 구성
 
-꾸란 자료와 글꼴, 앱 파일을 미리 준비해 함께 묶습니다. 핵심 읽기 기능은 외부 API나 CDN에 의존하지 않습니다.
+### 독립적으로 준비한 데이터를 갖춘 정적 애플리케이션
 
-프런트엔드는 정적 HTML, CSS, 순수 JavaScript로 구성됩니다. 오프라인 Python 파이프라인으로 꾸란 자료를 별도 준비합니다. 이전 버전은 Quran.com API에 의존했지만 현재 파이프라인은 QUL, QuranEnc, EveryAyah 자료를 사용합니다. JSON, 글꼴, 라이브러리를 로컬에 포함하고, 읽을 때 전체 자료가 아니라 필요한 Hizb 또는 Rub 분량과 선택한 번역판을 불러옵니다. 웹사이트와 블로그는 Jekyll, GitHub, Cloudflare Pages를 사용합니다. 개인 데이터와 프로젝트는 브라우저와 IndexedDB에 저장됩니다.
+Quran Web3는 일반적인 웹 기술인 HTML, CSS, 바닐라 JavaScript와 독립적으로 준비된 정적 데이터로 구축되었습니다. Python 스크립트가 프런트엔드와 별도로 읽기 자료를 준비합니다.
 
-## 탈중앙화 배포
+이전 버전은 Quran.com API에 의존했습니다. 현재 데이터 파이프라인은 QUL, QuranEnc, EveryAyah의 자료를 사용해 핵심 읽기 자료를 준비합니다. 해당 자료는 각 기여자 및 권리자에게 귀속됩니다.
 
-프로젝트 웹사이트는 프로젝트와 블로그를 소개하고, 별도 웹 앱은 읽기, 묵상, 창작, 학습에 쓰입니다. 이전 미리보기 주소 quranweb3.pages.dev는 공식 웹사이트로 이동합니다. 앱의 프로덕션 주소는 `app.quranweb3.org` (예정)입니다.
+꾸란 자료, 글꼴, 애플리케이션 라이브러리는 앱과 함께 패키징됩니다. 핵심 기능은 실시간 외부 API, 외부 CDN, 중앙 계정 서비스 없이 작동하도록 설계되었습니다.
 
-- [공식 웹사이트](https://quranweb3.org/ko/) · [블로그](https://quranweb3.org/ko/blog/)
-- 꾸란 열기: `app.quranweb3.org` (예정)
-- 이전 미리보기 주소: `quranweb3.pages.dev`
-- 선택적 Web3 접속: `quranweb3.unstoppable`
+앱은 IPFS를 통한 콘텐츠 주소 기반 배포를 위해 설계되었으며, 공개된 각 버전은 고유한 콘텐츠 식별자(CID)로 식별할 수 있습니다.
 
-IPFS를 통해 공개하는 각 버전은 자체 콘텐츠 식별자(CID)를 가질 수 있습니다. 접근 가능 여부는 CID만이 아니라 유지되는 사본, 피닝, 작동하는 게이트웨이에 달려 있습니다. 정적 구조만으로 첫 방문을 오프라인에서 할 수 있는 것은 아닙니다. 선택적 quranweb3.unstoppable 접속에는 호환 브라우저나 게이트웨이 및 설정이 필요합니다.
+| 계층 | 구현 방식 |
+| --- | --- |
+| **프런트엔드** | 정적 HTML, CSS, 바닐라 JavaScript |
+| **콘텐츠 준비** | 오프라인 Python 데이터 파이프라인 |
+| **읽기 자료** | 로컬에 패키징된 JSON과 정적 자산 |
+| **글꼴 및 라이브러리** | 자체 완결형 앱 자산 |
+| **데이터 로딩** | 리더의 필요에 따라 선택한 번역판 및 관련 Hizb 또는 Rub 부분 로딩 |
+| **개인 데이터** | 브라우저 저장소 및 JSON 백업·복원 |
+| **내 갤러리** | 로컬 IndexedDB 및 별도의 ZIP 백업·복원 |
+| **이미지 제작** | 기기 내 처리 및 PNG 내보내기 |
+| **소개 사이트 및 블로그** | Jekyll, GitHub, Cloudflare Pages · [quranweb3.org](https://quranweb3.org/) |
+| **앱 배포** | 콘텐츠 주소 기반 IPFS 릴리스 예정 |
 
+자료가 많다고 해서 방문할 때마다 대량의 데이터를 내려받을 필요는 없습니다. 리더는 전체 자료가 아닌 관련 부분의 데이터만 요청하도록 설계되었습니다.
+
+### 두 웹사이트, 하나의 프로젝트
+
+```text
+                             Quran Web3
+                                 │
+               ┌─────────────────┴─────────────────┐
+               │                                   │
+       프로젝트 웹사이트                  꾸란 웹 애플리케이션
+         quranweb3.org                     app.quranweb3.org
+        Cloudflare Pages                      IPFS (예정)
+               │                                   │
+       프로젝트 알아보기               읽기 · 성찰 · 창작 · 학습
+           개발 일지                      개인 읽기 및 갤러리
+                                                   │
+                                            브라우저 저장소
+                                            JSON + ZIP 백업
+```
+
+| 주소 | 역할 | 현재 상태 |
+| --- | --- | --- |
+| [quranweb3.org](https://quranweb3.org/) | 공식 다국어 프로젝트 웹사이트와 블로그 | 2026년 11월 30일부터 공개 |
+| `quranweb3.pages.dev` | 이전 미리보기 주소 | 공식 웹사이트로 리디렉션 |
+| `app.quranweb3.org` | 공식 꾸란 웹 애플리케이션 | 예정된 프로덕션 도메인 |
+| `quranweb3.unstoppable` | 선택적 Web3 접속 | 게이트웨이 또는 브라우저 지원 및 설정 필요 |
+
+IPFS는 예정된 배포 방식의 일부이며 유지되는 사본, 피닝, 작동하는 게이트웨이 없이도 앱에 계속 접근할 수 있다는 보장은 아닙니다. 정적 아키텍처 자체만으로 네트워크 연결 없이 첫 방문을 할 수 있는 것도 아닙니다.
+
+<a name="qw3-journey"></a>
 
 ## 개발 여정
 
-*호기심에서 시작해 한 걸음씩.*
+**2023년에 시작했습니다. 호기심은 여전합니다.**
 
-**모든 것은 호기심에서 시작됐다.** — 탈중앙화 웹에서 무엇을 만들 수 있을지 궁금했다. 작은 실험은 어느새 Quran Web3가 됐다.
+웹 퍼블리싱, IPFS, Web3 도메인, 심지어 초기 NFT 관련 아이디어를 시험해 보며 시작했습니다. 시간이 지나 꾸란 자체가 중심이 되었고, 프로젝트는 꾸란 리더, 연간 읽기 계획, 성찰 도구, 구절 이미지 스튜디오, 아랍 문자 읽기 수업으로 발전했습니다.
 
-**NFT를 실험하던 때도 있었다.** — 초기의 실험에는 NFT 관련 아이디어도 있었다. 결국 꾸란 자체가 프로젝트의 중심이 됐다.
+개발 일지에 담긴 몇 가지 순간:
 
-**파이썬 스크립트 하나가 여러 개로.** — 데이터를 오프라인에서 처리하는 일은 간단해 보였다. 그런데 번역에 각주, 메타데이터, 타즈위드까지 다루다 보니 스크립트도 한참 늘었다.
+| 이정표 | 그 뒤의 작은 이야기 |
+| --- | --- |
+| **모든 것은 호기심에서 시작됐다.** | 작은 탈중앙화 퍼블리싱 실험이 꾸란 웹사이트가 되었습니다. |
+| **파이썬 스크립트 하나가 여러 개로.** | 실시간 API 의존에서 벗어나는 데 꽤 많은 데이터 준비가 필요했습니다. |
+| **마이크를 잡을 시간.** | 초기의 합성 음성은 아랍어 학습에 잘 맞지 않았다. 이제는 더 세심한 제작 과정과 수동 검토를 거친다. |
+| **마지막 패치. 또다시.** | 아무래도 마지막 패치에도 그 자체의 여러 마지막 패치가 있을 수 있나 봅니다. |
+| **어느 금요일 오후…** | 금요 예배를 마치고 Solace를 보다가 ‘좀 허전하네’ 싶었다. 어쩌다 보니 거기에 이미지 편집기를 통째로 넣게 됐다. |
+| **이제 새 기능은 이쯤에서 멈출 때가 됐나 보다.** | 다음 단계는 남은 작업을 마치고 v1.0을 준비하는 것입니다. |
+| **우리만의 보금자리.** | 2026년 11월 30일, 다국어 프로젝트 웹사이트가 quranweb3.org에 공개되었습니다. |
+| **스무 개에서 마흔 개로.** | 구절 이미지 편집기가 모던과 클래식 배경 40종과 나만의 아이디어를 담을 수 있는 작은 창작 스튜디오로 성장했다. |
+| **마감이 아니라 책갈피.** | 1년 읽기 계획은 달력이 아닌 독자의 속도를 따라야 했다. 디지털 책갈피 덕분에 가능해졌다. |
+| **프로필 없이, 나만의 읽기.** | 수많은 작은 결정을 거치며 Quran Web3의 생각을 더 쉽게 표현할 수 있게 됐다. 프로필 없이, 나만의 읽기. 계정 없이, 프라이빗하게. |
+| **이번에는 정말 기능 추가를 멈출 수 있을지도.** | 반응형 레이아웃, 타이포그래피, 아이콘과 작은 세부 요소를 한 번 더 다듬었다. 첫 출시가 가까워지고 있다. |
+| **딱 하나만 더. 또다시.** | 작은 이미지 편집기가 다양한 글꼴, 다시 편집할 수 있는 프로젝트, 로컬 갤러리와 별도의 백업을 갖춘 개인 창작 공간으로 성장했습니다. |
+| **기능과 디자인 확정.** | 2026년 12월 13일, 글꼴, 출처 표기, 문구, 시각적 마무리를 한 번 더 다듬은 뒤 v1.0의 기능과 디자인을 확정했습니다. 검증, 무결성 확인, 배포는 여전히 남아 있습니다. |
 
-**마이크를 잡을 시간.** — 초기의 합성 음성은 아랍어 학습에 잘 맞지 않았다. 이제는 더 세심한 제작 과정과 수동 검토를 거친다.
+더 많은 이야기는 [프로젝트 웹사이트](https://quranweb3.org/)의 **Quran Web3의 뒷이야기**와 [개발 일지](https://quranweb3.org/blog/category/development-journal/)에서 읽을 수 있습니다.
 
-**마지막 패치. 또다시.** — 이제는 패치에 ‘마지막’이라는 말을 붙이기 전에 한 번 더 생각한다. 마지막 패치 뒤에 또 몇 번이나 ‘마지막 패치’가 나올 수 있더라.
-
-**어느 금요일 오후…** — 금요 예배를 마치고 Solace를 보다가 ‘좀 허전하네’ 싶었다. 어쩌다 보니 거기에 이미지 편집기를 통째로 넣게 됐다.
-
-**이제 새 기능은 이쯤에서 멈출 때가 됐나 보다.** — 이제는 꾸란 읽기 화면도, 완독 계획도, 아랍 문자 읽기 수업도, Solace도 나부터 즐겨 쓴다. 남은 일을 마무리하고 첫 출시를 준비할 때다.
-
-**우리만의 보금자리.** — 2026년 11월 30일, 다국어 프로젝트 웹사이트가 quranweb3.org에 공개되었습니다.
-
-**스무 개에서 마흔 개로.** — 구절 이미지 편집기가 모던과 클래식 배경 40종과 나만의 아이디어를 담을 수 있는 작은 창작 스튜디오로 성장했다.
-
-**마감이 아니라 책갈피.** — 1년 읽기 계획은 달력이 아닌 독자의 속도를 따라야 했다. 디지털 책갈피 덕분에 가능해졌다.
-
-**프로필 없이, 나만의 읽기.** — 수많은 작은 결정을 거치며 Quran Web3의 생각을 더 쉽게 표현할 수 있게 됐다. 프로필 없이, 나만의 읽기. 계정 없이, 프라이빗하게.
-
-**이번에는 정말 기능 추가를 멈출 수 있을지도.** — 반응형 레이아웃, 타이포그래피, 아이콘과 작은 세부 요소를 한 번 더 다듬었다. 첫 출시가 가까워지고 있다.
-
-**딱 하나만 더. 또다시.** — 작은 이미지 편집기가 다양한 글꼴, 다시 편집할 수 있는 프로젝트, 로컬 갤러리와 별도의 백업을 갖춘 개인 창작 공간으로 성장했습니다.
-
-**기능과 디자인 확정.** — 글꼴, 출처 표기, 문구와 시각적 세부 사항을 다시 다듬어 2026년 12월 13일에 v1.0 기능과 디자인을 확정했습니다.
-
-[Quran Web3의 뒷이야기](https://quranweb3.org/ko/#journey) · [개발 일지](https://quranweb3.org/ko/blog/category/development-journal/)
-
-## 출시 로드맵
+### v1.0으로 가는 길
 
 - [x] 공식 다국어 웹사이트와 블로그 공개.
 - [x] 자체 완결형 꾸란 데이터 파이프라인 구현.
 - [x] v1.0 기능 및 디자인 확정.
-- [ ] 공개 웹사이트와 문서 정합성 업데이트 배포.
+- [ ] 최종 정합성을 맞춘 공개 웹사이트와 문서를 배포합니다.
 - [ ] 학습 오디오 제작, 검토, 통합 완료.
 - [ ] 꾸란 낭송 오디오 검증.
 - [ ] 독립적인 앱 감사 완료.
@@ -188,29 +225,31 @@ IPFS를 통해 공개하는 각 버전은 자체 콘텐츠 식별자(CID)를 가
 - [ ] MASTER 무결성 잠금 완료.
 - [ ] 프로덕션 도메인 활성화 및 첫 공식 출시.
 
-체크된 항목은 완료된 마일스톤을 나타내며 모든 프로덕션 테스트 통과를 의미하지 않습니다.
+체크된 항목은 구현 이정표를 나타내며 모든 프로덕션 테스트가 완료되었음을 의미하지 않습니다.
 
 ## 감사의 말
 
-Quran Web3는 학자, 꾸란 출판자, 번역자, 낭송자, 데이터 기여자와 개발자의 노력에 힘입고 있습니다. 다음 기여자 및 자료에 감사드립니다.
+Quran Web3는 꾸란 자료를 이용할 수 있게 하는 학자, 꾸란 출판사, 번역자, 낭송자, 데이터 기여자, 개발자의 노력에 힘입고 있습니다.
 
-- Quran.com / Quran Foundation; Quranic Universal Library (QUL); QuranEnc; EveryAyah and Quran reciters
-- Tafsir Center for Quranic Studies (Tafsir Al-Mukhtasar); Abul A'la Maududi (Tafhim al-Qur'an); Risan — Quran JSON
-- ScrollReveal; SweetAlert2; dom-to-image; Font Awesome
-- Scheherazade New (SIL Global); Sofia Sans (the Sofia Sans Project Authors); me-Quran (Meor Ridzuan); KFGQPC Uthmanic font (King Fahd Glorious Quran Printing Complex); Surah Name V1 ([Quran.ws](https://fonts.quran.ws/fonts/surah-name-v1/)); Amiri Quran (the Amiri Quran Project Authors)
-- Noto fonts (the Noto Project Authors and Adobe for CJK); Lateef (SIL Global); Cormorant Upright (Christian Thalmann and the Cormorant Project Authors); Dancing Script (the Dancing Script Project Authors)
+프로젝트의 여러 개발 단계에서 자료와 작업으로 도움을 준 Quran.com과 Quran Foundation, QUL(Quranic Universal Library), QuranEnc, EveryAyah의 팀과 기여자에게 특별히 감사드립니다.
 
-제3자의 꾸란 본문, 번역, 타프시르, 녹음, 글꼴 및 소프트웨어는 각각의 기여자와 권리자에게 귀속됩니다. Surah Name V1은 Quran.ws에서 배포하며 해당 목록에는 KFGQPC 라이선스로 표시됩니다. 스튜디오 글꼴 디렉터리에는 원본 SIL Open Font License 고지가 포함되며 CJK 서브셋은 로컬에서 준비합니다. 판본별 출처와 자세한 정보는 앱 문서에 있습니다. 감사 표기는 무제한 재배포 권리, 공식 보증 또는 제휴를 의미하지 않습니다.
+Scheherazade New(SIL Global), Sofia Sans(Sofia Sans Project Authors), me-Quran(Meor Ridzuan), KFGQPC 우스마니 글꼴, Amiri Quran(Amiri Quran Project Authors)의 글꼴 기여자에게도 감사드립니다. Surah Name V1은 [Quran.ws](https://fonts.quran.ws/fonts/surah-name-v1/)를 통해 배포되며 해당 카탈로그에는 KFGQPC(King Fahd Glorious Quran Printing Complex) 라이선스로 표기되어 있습니다. 구절 이미지 스튜디오는 Noto 글꼴(Noto Project Authors 및 CJK의 Adobe), Lateef(SIL Global), Cormorant Upright(Christian Thalmann 및 Cormorant Project Authors), Dancing Script(Dancing Script Project Authors)도 사용합니다. 포함된 스튜디오 글꼴 디렉터리에는 원본 SIL Open Font License 고지문이 있으며, 감사 표기가 무제한 재배포 권리를 의미하지는 않습니다.
+
+제3자의 꾸란 본문, 번역, 타프시르, 녹음 및 기타 자료는 각 출처와 권리자에게 귀속됩니다. 판본별 출처와 추가 감사 표기는 앱 문서에 제공됩니다. 이러한 단체의 보증이나 공식 제휴를 의미하지는 않습니다.
 
 ## Quran Web3 후원하기
 
-후원은 전적으로 자발적입니다. 읽기, 학습, 창작, 개인 데이터 관리에는 계정이나 기여가 필요하지 않습니다. 앱 스냅샷이 공개되면 원하는 사람이 자신의 IPFS 노드에 루트 CID를 피닝할 수 있습니다. 가용성은 파일을 보존하고 제공하는 피어에 달려 있으며 공동 호스팅에는 저장 공간과 대역폭이 사용됩니다. CID와 안내는 준비되는 대로 공식 웹사이트에서 제공합니다.
-
-[공식 웹사이트](https://quranweb3.org/ko/#co-hosting)
+후원은 전적으로 자발적입니다. 읽기, 학습, 이미지 제작 및 개인 데이터 관리를 위해 계정이나 후원이 필요하지 않습니다. 앱 스냅샷이 공개된 후 IPFS 공동 호스팅에 도움을 주고 싶은 분은 [공식 웹사이트](https://quranweb3.org/#co-hosting)의 루트 CID와 안내를 이용할 수 있습니다.
 
 ## 프로젝트 링크
 
-[GitHub](https://github.com/quran-web3) · [LinkedIn](https://www.linkedin.com/in/quran-web3/) · [공식 웹사이트](https://quranweb3.org/ko/) · [블로그](https://quranweb3.org/ko/blog/) · [이전 웹사이트](https://quran-web3.github.io/)
+| | |
+| --- | --- |
+| **GitHub** | [github.com/quran-web3](https://github.com/quran-web3) — 개발 활동 및 프로젝트 역사 |
+| **LinkedIn** | [linkedin.com/in/quran-web3](https://www.linkedin.com/in/quran-web3/) — 프로젝트 소식 |
+| **웹사이트** | [quranweb3.org](https://quranweb3.org/) — 공식 다국어 프로젝트 웹사이트 |
+| **블로그** | [quranweb3.org/blog/](https://quranweb3.org/blog/) — 기사 및 개발 일지 |
+| **이전 웹사이트** | [quran-web3.github.io](https://quran-web3.github.io/) — 프로젝트의 이전 주소 |
 
 ---
 
@@ -229,3 +268,4 @@ Quran Web3는 학자, 꾸란 출판자, 번역자, 낭송자, 데이터 기여�
 **알함둘릴라(Alhamdulillah).**
 
 </div>
+

@@ -1,186 +1,223 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../assets/profile/logo-dark.png">
-  <img src="../logo.png" alt="Quran Web3" width="320">
-</picture>
+<p align="center">
+  <img src="https://github.com/quran-web3/quran-web3/blob/main/logo.png" alt="Quran Web3" width="320" />
+</p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../assets/profile/bismillah-dark.png">
-  <img src="../bismillah.png" alt="Bismillahirrahmanirrahim" width="480">
-</picture>
-
-[English](../README.md) · [Bahasa Indonesia](README.id.md) · [Français](README.fr.md) · [Español](README.es.md) · [Русский](README.ru.md) · **Português**  
-[Deutsch](README.de.md) · [简体中文](README.zh.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md)
+<p align="center">
+  <img src="https://github.com/quran-web3/quran-web3/blob/main/bismillah.png" alt="Bismillahirrahmanirrahim" width="520" />
+</p>
 
 ### Pessoal, sem perfil.<br />Privado, sem conta.
 
 **Privado • Pessoal • Feito para durar**
 
-Quran Web3 é um projeto independente para ler, ouvir e explorar o Alcorão no navegador.
+Um projeto independente para ler e estudar o Alcorão.<br />
+Um projeto movido pela curiosidade, passo a passo.
 
-*Um projeto movido pela curiosidade, passo a passo.*
+<p>
+  <img alt="Project status: preparing v1.0" src="https://img.shields.io/badge/Status-Preparing%20v1.0-1f7a4a?style=flat-square" />
+  <img alt="Since 2023" src="https://img.shields.io/badge/Since-2023-304057?style=flat-square" />
+  <img alt="Independent project" src="https://img.shields.io/badge/Project-Independent-304057?style=flat-square" />
+  <br />
+  <img alt="12 interface languages" src="https://img.shields.io/badge/Languages-12-535fd7?style=flat-square" />
+  <img alt="Vanilla JavaScript" src="https://img.shields.io/badge/Frontend-Vanilla%20JS-535fd7?style=flat-square" />
+  <img alt="IPFS delivery planned" src="https://img.shields.io/badge/Delivery-IPFS%20planned-8c522d?style=flat-square" />
+</p>
 
-**Em preparação v1.0**
+**[Site oficial](https://quranweb3.org/)** · **[Blog](https://quranweb3.org/blog/)** · **[Diário de desenvolvimento](https://quranweb3.org/blog/category/development-journal/)** · **[LinkedIn](https://www.linkedin.com/in/quran-web3/)**
 
-[Site oficial](https://quranweb3.org/pt/) · [Blog](https://quranweb3.org/pt/blog/) · [Diário de desenvolvimento](https://quranweb3.org/pt/blog/category/development-journal/) · [LinkedIn](https://www.linkedin.com/in/quran-web3/)
+[English](../README.md) · [Bahasa Indonesia](README.id.md) · [Français](README.fr.md) · [Español](README.es.md) · [Русский](README.ru.md) · **Português** · [Deutsch](README.de.md) · [简体中文](README.zh.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md)
+
+[O projeto](#qw3-project) · [A experiência](#qw3-experience) · [Idiomas](#qw3-languages) · [Arquitetura](#qw3-architecture) · [A trajetória](#qw3-journey)
 
 </div>
 
 ---
 
+<a name="qw3-project"></a>
+
 ## O projeto
 
-O Quran Web3 começou em 2023 como um experimento pessoal de publicação na web. Aos poucos, passou a tratar de algo cotidiano: abrir o Alcorão e encontrar o caminho de volta à leitura.
+Quran Web3 começou em 2023 como uma experiência pessoal de publicação na web e tecnologia descentralizada. Ao longo do caminho, tornou-se um site do Alcorão que eu realmente queria usar.
 
-O Quran Web3 usa uma arquitetura web autônoma, projetada para distribuição por IPFS, para que o foco continue no Alcorão, e não na tecnologia.
+Hoje reúne leitura, recitação, tradução, reflexão, aprendizado inicial, hábitos pessoais de leitura e um pouco de espaço para a criatividade — sem exigir uma conta ou perfil pessoal para aproveitar a experiência.
 
-> O site oficial e o blog estão no ar desde 30 de novembro de 2026. Os recursos e o design do aplicativo v1.0 foram definidos em 13 de dezembro de 2026 (Feature & Design Lock), e o primeiro lançamento em produção está sendo preparado. O escopo abaixo descreve a implementação definida, não testes de produção concluídos. Demonstrações anteriores podem ser diferentes.
+O objetivo é simples: ajudar as pessoas a acessar, explorar e voltar ao Alcorão sempre que precisarem. A tecnologia existe para apoiar esse propósito, não para se tornar o centro dele.
 
-| **6.236** | **114** | **604** | **12** |
+> **Status do lançamento:** O site oficial multilíngue e o blog foram lançados em 30 de novembro de 2026. As funcionalidades e o design do aplicativo web do Alcorão v1.0 foram definidos em 13 de dezembro de 2026 (Feature & Design Lock), e seu primeiro lançamento oficial em produção está sendo preparado. Ainda faltam a integração de áudio, a validação das recitações, a auditoria independente, as verificações da compilação de produção, a verificação de IPFS e o MASTER Integrity Lock. As funcionalidades abaixo representam o escopo definido da v1.0; não significam que todos os testes de produção foram concluídos ou que o aplicativo já foi lançado oficialmente. Demonstrações públicas anteriores podem não incluí-las.
+
+<div align="center">
+
+| **6,236** | **114** | **604** | **12** |
 | :---: | :---: | :---: | :---: |
 | Versículos | Suras | Páginas do mushaf | Idiomas de interface |
 
+</div>
+
+<a name="qw3-experience"></a>
+
 ## A experiência
 
-### O aplicativo de leitura do Alcorão
+### 📖 Ler e compreender
 
-Leia por página do mushaf ou por sura.
+| Recurso | O que você pode fazer |
+| --- | --- |
+| **Leitor do Alcorão** | Ler por página do mushaf ou sura, navegar por página, sura, juz ou versículo e buscar uma posição de leitura. |
+| **Exibição do árabe** | Escolher o texto uthmani padrão, tajwid com cores ou exploração palavra por palavra. |
+| **Traduções e tafsir** | Escolher uma edição de tradução, explorar as notas de rodapé disponíveis e ler o tafsir Al-Mukhtasar. |
+| **Recitação** | Ouvir recitações do Alcorão, escolher seu recitador preferido e repetir versículos para uma prática mais focada. |
+| **Preferências de leitura** | Ajustar o tamanho dos textos, escolher Claro, Escuro ou Sépia e ocultar a tradução quando preferir ler apenas o árabe. |
 
-<p align="center">
-  <img src="../assets/profile/reader-illustration.png" alt="O aplicativo de leitura do Alcorão" width="360">
-</p>
+### 🗓️ Transforme a leitura em hábito
 
-- **Modo de páginas do mushaf** — Leia o Alcorão seguindo a divisão tradicional do mushaf em 604 páginas. Vá direto a um versículo quando precisar.
-- **Navegação e busca** — Navegue por páginas, suratas, juz e versículos ou use a busca para encontrar uma passagem do Alcorão.
-- **Recitação e repetição de versículos** — Ouça as recitações disponíveis e volte a ouvir os versículos que escolher, no seu ritmo.
-- **Traduções e significado palavra por palavra** — Leia as traduções disponíveis e consulte o sentido de cada palavra ao lado do texto árabe.
-- **Visualização de tajwid** — As cores destacam orientações de leitura no texto. Se precisar de ajuda com a recitação, procure um professor qualificado.
-- **Tafsir Al-Mukhtasar** — Leia as explicações concisas de Al-Mukhtasar para entender o contexto de um versículo.
+**O Alcorão em um Ano** — Uma jornada pessoal de leitura dividida em 365 partes. Seu marcador digital só avança quando você marca como concluída a parte na posição do marcador. Consulte ou releia qualquer parte sem mover o marcador. O calendário é um guia, não uma restrição.
 
-Escolha um recitador, consulte notas de tradução disponíveis, ajuste os tamanhos do árabe e da tradução e alterne entre texto uthmani padrão, marcações coloridas de tajwid e leitura palavra por palavra. Oculte a tradução quando preferir ler apenas o árabe. Escolha o tema claro, escuro ou sépia.
+**Começar a ler / Continuar Leitura** — Comece a leitura ou retorne à última posição de leitura salva.
 
-### Um hábito de leitura que cabe no seu dia.
+**Versículo do Dia** — Um pequeno convite para abrir o Alcorão, com um link direto para ler o versículo selecionado em seu contexto.
 
-**Começar a ler / Continuar Leitura** — Comece a ler ou retome a leitura de onde parou.
+### 🌿 Encontre seu conforto
 
-**Versículo do Dia** — Reserve um momento para ler a cada dia. Descubra um versículo selecionado no Quran Web3 e leia a passagem em que ele aparece.
+Explore versículos selecionados do Alcorão por meio de oito temas: Ansiedade & Preocupação, Tristeza & Luto, Paciência & Adversidade, Gratidão & Alegria, Raiva & Perdão, Esperança & Confiança, Paz & Serenidade, Solidão & Buscar ajuda. Leia cada versículo selecionado junto à passagem que o cerca para compreender melhor seu contexto.
 
-### O Alcorão em um Ano
+### 🎨 Estúdio de imagens de versículos
 
-Leia o Alcorão em 365 partes. O marcador digital só avança quando você marca como concluída a parte em que ele está. O calendário serve de orientação, não de limite.
+Crie imagens de versículos do Alcorão para reflexão pessoal, educação e compartilhamento. Comece com um versículo selecionado em Encontre seu conforto ou escolha um diretamente no modo de páginas do mushaf do leitor.
 
-Explore ou releia qualquer parte sem mover o marcador digital.
+- 40 fundos integrados: 20 de estilo Moderno e 20 de estilo Clássico, com opção de usar o seu próprio.
+- Seis fontes para o árabe e quatro para a tradução; texto árabe, tradução e referência do versículo ajustáveis, com marca-d’água Quran Web3 opcional.
+- Tamanhos de imagem quadrado, retrato, paisagem e personalizado, com exportação PNG e opção de fundo transparente.
+- Salve projetos editáveis e depois reabra e refine-os em **Minha galeria**, dentro de **Meus dados**. Exportar PNG não exige salvar o projeto.
 
-### Encontre seu conforto
+O editor funciona no navegador. O processamento de imagens e os fundos pessoais permanecem no seu dispositivo; os projetos salvos são armazenados localmente no IndexedDB. Escolha fundos adequados e use o texto corânico e sua referência com respeito.
 
-Reflita sobre versículos selecionados em oito temas ligados às emoções, incluindo paciência, gratidão, esperança e paz. Explore cada versículo no contexto da passagem.
+### 🔤 Aprenda a ler árabe
 
-Ansiedade & Preocupação · Tristeza & Luto · Paciência & Adversidade · Gratidão & Alegria · Raiva & Perdão · Esperança & Confiança · Paz & Serenidade · Solidão & Buscar ajuda
+Um módulo original voltado a iniciantes, com seis níveis e 36 lições, começando por letras e sinais vocálicos e introduzindo palavras e frases aos poucos. Pratique no seu ritmo, com o progresso das lições salvo localmente.
 
-<p align="center">
-  <img src="../assets/profile/solace-patience.svg" alt="Paciência &amp; Adversidade" width="104">
-  <img src="../assets/profile/solace-hope.svg" alt="Esperança &amp; Confiança" width="104">
-  <img src="../assets/profile/solace-peace.svg" alt="Paz &amp; Serenidade" width="104">
-</p>
+Exemplos de áudio estão sendo preparados com vozes sintetizadas e sujeitos a revisão manual de clareza e pronúncia antes de serem integrados à primeira versão. O módulo aborda a leitura básica da escrita árabe vocalizada e alguns sinais do mushaf, não um curso completo de recitação do Alcorão ou tajwid. Professores qualificados continuam essenciais para aprender a recitar corretamente.
 
-### Estúdio de imagens de versículos
+### 🔖 Torne a experiência sua
 
-Crie imagens com versículos para reflexão, aprendizado e compartilhamento. Parta de um versículo selecionado ou escolha diretamente no modo de páginas do mushaf. Use 40 fundos integrados (20 modernos e 20 clássicos), seu próprio fundo ou uma tela transparente. Escolha entre 6 fontes árabes e 4 para a tradução; ajuste texto árabe, tradução e referência, com marca d’água Quran Web3 opcional. Exporte PNG quadrado, retrato, paisagem ou tamanho personalizado sem salvar um projeto. Salve criações editáveis em Minha galeria para retomar depois. Fundos pessoais e processamento das imagens ficam no seu dispositivo. Trate o texto corânico e sua referência com respeito.
+**Meus dados** reúne seus favoritos, notas pessoais, Lido Recentemente (até nove registros), progresso de leitura e aprendizado, preferências e **Minha galeria**. **Backup e restauração** oferece backups separados de dados pessoais compatíveis e projetos visuais salvos, sem conta.
 
-<p align="center">
-  <img src="../assets/profile/studio-modern.webp" alt="Estúdio de imagens de versículos · 01" width="168">
-  <img src="../assets/profile/studio-classic.png" alt="Estúdio de imagens de versículos · 02" width="168">
-</p>
+| Sua experiência de leitura | Seus dados pessoais |
+| --- | --- |
+| Sem necessidade de conta | Armazenados no seu navegador |
+| Progresso de leitura e aprendizado, favoritos, notas e preferências | Exporte e restaure dados pessoais compatíveis com um backup JSON |
+| Criações editáveis em Minha galeria | Armazenamento local no IndexedDB; backup e restauração ZIP separados |
+| Três temas visuais | Sem banco de contas centralizado para dados pessoais de leitura ou criações salvas |
 
-### Aprenda a ler árabe
+O armazenamento do navegador depende do navegador e do endereço do site. Faça backup dos dados pessoais compatíveis e dos projetos da galeria antes de limpar os dados do site ou mudar de navegador ou domínio. O backup JSON de dados pessoais não inclui a galeria; guarde o backup ZIP separadamente. Mantenha seus arquivos de backup privados e restaure apenas backups confiáveis.
 
-O módulo original para iniciantes contém 6 níveis e 36 lições, com progresso salvo localmente. Ensina as bases da leitura do árabe vocalizado e alguns sinais do mushaf, não um curso completo de recitação ou tajwid. Um professor qualificado continua essencial para aprender a recitar corretamente.
+O aplicativo não mantém um banco de contas centralizado para os dados pessoais de leitura. No entanto, provedores de hospedagem, gateways IPFS e outros serviços de infraestrutura podem processar informações técnicas comuns das requisições de forma independente.
 
-<p align="center">
-  <img src="../assets/profile/learn-level-1.svg" alt="Aprenda a ler árabe · 1" width="90">
-  <img src="../assets/profile/learn-level-6.svg" alt="Aprenda a ler árabe · 6" width="90">
-</p>
-
-Exemplos de áudio com voz sintetizada estão sendo preparados e passam por revisão manual de clareza e pronúncia antes da integração ao primeiro lançamento.
-
-## Privacidade e dados pessoais
-
-Comece a usar as principais ferramentas de leitura sem precisar criar uma conta.
-
-**Meus dados** — Gerencie Favoritos, Notas, Lido Recentemente (até 9 entradas), progresso de leitura e aprendizado, preferências e projetos editáveis em Minha galeria. Os projetos ficam localmente no IndexedDB. Backup e restauração permite exportar e restaurar dados pessoais compatíveis em JSON e projetos da galeria em ZIP separado. Exportar PNG não exige salvar um projeto.
-
-O armazenamento é específico do navegador e do endereço do site. Apagar os dados pode remover progresso e projetos; guarde os dois backups antes de mudar de navegador, dispositivo ou domínio. Mantenha-os privados e restaure apenas arquivos confiáveis. Não existe banco de contas centralizado para dados de leitura ou projetos, mas provedores de hospedagem e gateways podem processar independentemente informações técnicas comuns das requisições.
+<a name="qw3-languages"></a>
 
 ## Idiomas
 
-|  |  |  |
-| --- | --- | --- |
-| [English](../README.md) | [Bahasa Indonesia](README.id.md) | [Français](README.fr.md) |
-| [Español](README.es.md) | [Русский](README.ru.md) | **Português** |
-| [Deutsch](README.de.md) | [简体中文](README.zh.md) | [日本語](README.ja.md) |
-| [한국어](README.ko.md) | [हिन्दी](README.hi.md) | [বাংলা](README.bn.md) |
+A interface está disponível em doze idiomas, tendo o inglês como idioma de referência para a localização.
 
-Os idiomas da interface são distintos da disponibilidade de traduções do Alcorão, tafsir, recursos palavra por palavra, recitadores e conteúdo de aprendizado. O inglês é a referência editorial.
+| | | |
+| --- | --- | --- |
+| [English (`en`)](../README.md) | [Bahasa Indonesia (`id`)](README.id.md) | [Français (`fr`)](README.fr.md) |
+| [Español (`es`)](README.es.md) | [Русский (`ru`)](README.ru.md) | **Português (`pt`)** |
+| [Deutsch (`de`)](README.de.md) | [简体中文 (`zh`)](README.zh.md) | [日本語 (`ja`)](README.ja.md) |
+| [한국어 (`ko`)](README.ko.md) | [हिन्दी (`hi`)](README.hi.md) | [বাংলা (`bn`)](README.bn.md) |
+
+A localização da interface é independente da disponibilidade de edições de tradução do Alcorão, recursos palavra por palavra, recitadores e conteúdo de aprendizado.
+
+<a name="qw3-architecture"></a>
 
 ## Arquitetura
 
-Os recursos do Alcorão, as fontes e os arquivos do aplicativo são preparados e empacotados juntos. As funções essenciais de leitura não dependem de APIs ou CDNs externas.
+### Um aplicativo estático com dados preparados de forma independente
 
-O frontend usa HTML, CSS e JavaScript puro em arquivos estáticos. Um pipeline Python offline prepara separadamente os recursos corânicos: versões anteriores dependiam de APIs do Quran.com, e o pipeline atual utiliza QUL, QuranEnc e EveryAyah. JSON, fontes e bibliotecas são incluídos localmente. O leitor carrega as partes pertinentes de hizb ou rub e as edições de tradução escolhidas, em vez de toda a coleção. O site e blog usam Jekyll, GitHub e Cloudflare Pages. Dados pessoais e projetos ficam no navegador e no IndexedDB.
+Quran Web3 utiliza tecnologias web comuns: HTML, CSS, JavaScript puro e dados estáticos preparados de forma independente. Scripts Python preparam os recursos de leitura separadamente do frontend.
 
-## Distribuição descentralizada
+Versões anteriores dependiam das APIs do Quran.com. O pipeline atual prepara os principais recursos de leitura a partir de QUL, QuranEnc e EveryAyah. Esses recursos continuam associados aos seus respectivos colaboradores e titulares de direitos.
 
-O site apresenta o projeto e hospeda o blog; o aplicativo separado é para ler, refletir, criar e aprender. O antigo endereço de prévia quranweb3.pages.dev redireciona para o site oficial. O endereço de produção do aplicativo é `app.quranweb3.org` (planejado).
+Recursos do Alcorão, fontes e bibliotecas são empacotados com o aplicativo. Suas funções essenciais foram projetadas para funcionar sem APIs externas em tempo real, CDNs externas ou serviços de contas centralizados.
 
-- [Site oficial](https://quranweb3.org/pt/) · [Blog](https://quranweb3.org/pt/blog/)
-- Abrir o Alcorão: `app.quranweb3.org` (planejado)
-- Antigo endereço de prévia: `quranweb3.pages.dev`
-- Acesso Web3 opcional: `quranweb3.unstoppable`
+O aplicativo foi projetado para distribuição endereçada por conteúdo via IPFS, permitindo que cada versão publicada seja identificada por seu próprio identificador de conteúdo (CID).
 
-Cada versão publicada por IPFS pode ter um identificador de conteúdo (CID) próprio. A disponibilidade depende de cópias mantidas, pinning e gateways funcionais, não apenas do CID. A arquitetura estática não permite, por si só, uma primeira visita sem rede. O acesso opcional quranweb3.unstoppable requer configuração e navegador ou gateway compatível.
+| Camada | Abordagem |
+| --- | --- |
+| **Frontend** | HTML estático, CSS, JavaScript puro |
+| **Preparação de conteúdo** | Pipeline de dados Python offline |
+| **Recursos de leitura** | JSON e recursos estáticos empacotados localmente |
+| **Fontes e bibliotecas** | Recursos autocontidos do aplicativo |
+| **Carregamento de dados** | Edições de tradução selecionadas e partes relevantes de hizb ou rub, conforme a necessidade do leitor |
+| **Dados pessoais** | Armazenamento no navegador com backup e restauração JSON |
+| **Minha galeria** | IndexedDB local com backup e restauração ZIP separados |
+| **Criação de imagens** | Processamento no dispositivo e exportação PNG |
+| **Site de apresentação e blog** | Jekyll, GitHub, Cloudflare Pages · [quranweb3.org](https://quranweb3.org/) |
+| **Distribuição do aplicativo** | Versões IPFS endereçadas por conteúdo, planejadas |
 
+Uma biblioteca grande não precisa significar um download grande a cada visita. O leitor foi projetado para solicitar as partes relevantes dos dados, em vez de toda a coleção de uma vez.
+
+### Dois sites, um projeto
+
+```text
+                                   Quran Web3
+                                       │
+                  ┌────────────────────┴────────────────────┐
+                  │                                         │
+           Site do projeto                      Aplicativo web do Alcorão
+            quranweb3.org                           app.quranweb3.org
+           Cloudflare Pages                          IPFS (planejado)
+                  │                                         │
+          Conheça o projeto                 Ler · Refletir · Criar · Aprender
+      Diário de desenvolvimento                 Leitura pessoal e galeria
+                                                            │
+                                                Armazenamento no navegador
+                                                    Backups JSON + ZIP
+```
+
+| Destino | Função | Status atual |
+| --- | --- | --- |
+| [quranweb3.org](https://quranweb3.org/) | Site oficial multilíngue do projeto e blog | Online desde 30 de novembro de 2026 |
+| `quranweb3.pages.dev` | Antigo endereço de prévia | Redireciona para o site oficial |
+| `app.quranweb3.org` | Aplicativo web oficial do Alcorão | Domínio de produção planejado |
+| `quranweb3.unstoppable` | Acesso Web3 opcional | Requer suporte e configuração de gateway ou navegador |
+
+IPFS faz parte da abordagem de distribuição planejada, não uma promessa de que o aplicativo permanecerá acessível sem cópias mantidas, pinning ou gateways funcionais. Uma arquitetura estática também não torna a primeira visita possível sem conexão de rede por si só.
+
+<a name="qw3-journey"></a>
 
 ## A trajetória
 
-*Um projeto movido pela curiosidade, passo a passo.*
+**Desde 2023. A curiosidade continua.**
 
-**Tudo começou por curiosidade.** — Eu queria ver o que conseguiria criar na web descentralizada. A pequena experiência acabou virando o Quran Web3.
+Tudo começou com experiências em publicação na web, IPFS, domínios Web3 e até algumas ideias iniciais relacionadas a NFTs. Com o tempo, o próprio Alcorão tornou-se o foco, e o projeto cresceu até incluir um leitor, um plano anual de leitura, ferramentas de reflexão, um estúdio de imagens de versículos e lições de leitura do árabe.
 
-**Também houve uma fase de NFTs.** — As primeiras experiências incluíam ideias relacionadas a NFTs. No fim, o próprio Alcorão virou o foco.
+Alguns momentos do diário de desenvolvimento:
 
-**Um script Python virou muitos.** — Um fluxo de processamento offline parecia simples. Aí vieram traduções, notas de rodapé, metadados, tajwid e muitos outros scripts.
+| Marco | A pequena história por trás dele |
+| --- | --- |
+| **Tudo começou por curiosidade.** | Uma pequena experiência de publicação descentralizada tornou-se um site do Alcorão. |
+| **Um script Python virou muitos.** | Deixar de depender de APIs em tempo real acabou exigindo bastante preparação de dados. |
+| **Hora de pegar o microfone.** | As primeiras vozes sintetizadas não funcionaram muito bem nas lições de árabe. Agora o áudio passa por um processo mais cuidadoso de produção e revisão manual. |
+| **O patch final. De novo.** | Aparentemente, um patch final pode ter vários outros patches finais. |
+| **Numa tarde de sexta-feira...** | Depois da oração de sexta-feira, olhei para o Solace e pensei: “Está meio vazio.” Sei lá como, ele acabou ganhando um editor de imagens completo. |
+| **Talvez seja hora de parar de acrescentar funções.** | O próximo passo é concluir o trabalho restante e preparar a v1.0. |
+| **Uma casa própria.** | Em 30 de novembro de 2026, o site multilíngue entrou no ar em quranweb3.org. |
+| **De vinte para quarenta.** | O editor de imagens de versículos virou um pequeno estúdio criativo, com quarenta fundos modernos e clássicos e espaço para suas próprias ideias. |
+| **Um marcador, não um prazo.** | O plano anual precisava acompanhar o leitor, não o calendário. Um marcador digital tornou isso possível. |
+| **Pessoal, sem perfil.** | Depois de tantas pequenas decisões, ficou mais fácil expressar a ideia do Quran Web3: pessoal, sem perfil; privado, sem conta. |
+| **Talvez desta vez a gente pare mesmo de acrescentar funções.** | Mais uma rodada de ajustes nos layouts responsivos, na tipografia, nos ícones e nos pequenos detalhes. O primeiro lançamento está mais perto. |
+| **Só mais uma coisinha. De novo.** | O pequeno editor de imagens virou um espaço criativo pessoal, com mais fontes, projetos editáveis, uma galeria local e seu próprio sistema de backup. |
+| **Funcionalidades e design definidos.** | Em 13 de dezembro de 2026, as funcionalidades e o design da v1.0 foram definidos após outra rodada de ajustes tipográficos, créditos, textos e acabamento visual. A verificação, a integridade e a distribuição ainda estão por vir. |
 
-**Hora de pegar o microfone.** — As primeiras vozes sintetizadas não funcionaram muito bem nas lições de árabe. Agora o áudio passa por um processo mais cuidadoso de produção e revisão manual.
+O restante da história está em **Por trás do Quran Web3** no [site do projeto](https://quranweb3.org/) e no [Diário de desenvolvimento](https://quranweb3.org/blog/category/development-journal/).
 
-**O patch final. De novo.** — Aprendi a pensar duas vezes antes de chamar um patch de “final”. Pelo visto, depois dele ainda cabem mais uns quantos patches “finais”.
-
-**Numa tarde de sexta-feira...** — Depois da oração de sexta-feira, olhei para o Solace e pensei: “Está meio vazio.” Sei lá como, ele acabou ganhando um editor de imagens completo.
-
-**Talvez seja hora de parar de acrescentar funções.** — Já gosto de usar o leitor, o programa de khatm, as lições de leitura em árabe e o Solace. Agora é terminar o que falta e preparar o primeiro lançamento.
-
-**Uma casa própria.** — Em 30 de novembro de 2026, o site multilíngue entrou no ar em quranweb3.org.
-
-**De vinte para quarenta.** — O editor de imagens de versículos virou um pequeno estúdio criativo, com quarenta fundos modernos e clássicos e espaço para suas próprias ideias.
-
-**Um marcador, não um prazo.** — O plano anual precisava acompanhar o leitor, não o calendário. Um marcador digital tornou isso possível.
-
-**Pessoal, sem perfil.** — Depois de tantas pequenas decisões, ficou mais fácil expressar a ideia do Quran Web3: pessoal, sem perfil; privado, sem conta.
-
-**Talvez desta vez a gente pare mesmo de acrescentar funções.** — Mais uma rodada de ajustes nos layouts responsivos, na tipografia, nos ícones e nos pequenos detalhes. O primeiro lançamento está mais perto.
-
-**Só mais uma coisinha. De novo.** — O pequeno editor de imagens virou um espaço criativo pessoal, com mais fontes, projetos editáveis, uma galeria local e seu próprio sistema de backup.
-
-**Funcionalidades e design definidos.** — Depois de mais ajustes de tipografia, créditos, textos e acabamento visual, os recursos e o design da v1.0 foram definidos em 13 de dezembro de 2026.
-
-[Por trás do Quran Web3](https://quranweb3.org/pt/#journey) · [Diário de desenvolvimento](https://quranweb3.org/pt/blog/category/development-journal/)
-
-## Roteiro de lançamento
+### O caminho até a v1.0
 
 - [x] Lançar o site oficial e blog multilíngue.
 - [x] Implementar o pipeline autônomo de dados corânicos.
 - [x] Definir os recursos e o design da v1.0.
-- [ ] Publicar a atualização do site e da documentação pública.
+- [ ] Publicar o alinhamento final do site público e da documentação.
 - [ ] Concluir produção, revisão e integração dos áudios de aprendizado.
 - [ ] Validar as gravações de recitação do Alcorão.
 - [ ] Concluir a auditoria independente do aplicativo.
@@ -188,29 +225,31 @@ Cada versão publicada por IPFS pode ter um identificador de conteúdo (CID) pr�
 - [ ] Concluir o bloqueio de integridade do MASTER.
 - [ ] Ativar o domínio de produção e publicar a primeira versão oficial.
 
-Os itens marcados representam marcos concluídos, não a aprovação de todos os testes de produção.
+Os itens marcados descrevem marcos de implementação, não uma afirmação de que todos os testes de produção foram concluídos.
 
 ## Agradecimentos
 
-Quran Web3 se beneficia do trabalho de estudiosos, editores do Alcorão, tradutores, recitadores, colaboradores de dados e desenvolvedores. Agradecemos aos seguintes colaboradores e recursos:
+Quran Web3 se beneficia do trabalho de estudiosos, editores do Alcorão, tradutores, recitadores, colaboradores de dados e desenvolvedores que tornam os recursos corânicos acessíveis.
 
-- Quran.com / Quran Foundation; Quranic Universal Library (QUL); QuranEnc; EveryAyah and Quran reciters
-- Tafsir Center for Quranic Studies (Tafsir Al-Mukhtasar); Abul A'la Maududi (Tafhim al-Qur'an); Risan — Quran JSON
-- ScrollReveal; SweetAlert2; dom-to-image; Font Awesome
-- Scheherazade New (SIL Global); Sofia Sans (the Sofia Sans Project Authors); me-Quran (Meor Ridzuan); KFGQPC Uthmanic font (King Fahd Glorious Quran Printing Complex); Surah Name V1 ([Quran.ws](https://fonts.quran.ws/fonts/surah-name-v1/)); Amiri Quran (the Amiri Quran Project Authors)
-- Noto fonts (the Noto Project Authors and Adobe for CJK); Lateef (SIL Global); Cormorant Upright (Christian Thalmann and the Cormorant Project Authors); Dancing Script (the Dancing Script Project Authors)
+Um agradecimento especial às equipes e colaboradores do Quran.com e Quran Foundation, QUL (Quranic Universal Library), QuranEnc e EveryAyah, cujos recursos e trabalhos apoiaram o desenvolvimento do projeto em diferentes etapas.
 
-Textos corânicos, traduções, tafsirs, gravações, fontes e programas de terceiros continuam vinculados aos respectivos colaboradores e titulares de direitos. Surah Name V1 é distribuída por Quran.ws, cujo catálogo indica a licença KFGQPC. O diretório de fontes do Studio contém os avisos originais SIL Open Font License; subconjuntos CJK são preparados localmente. Créditos por edição e outros detalhes estão na documentação do aplicativo. O reconhecimento não implica direitos irrestritos de redistribuição, endosso ou vínculo formal.
+Agradecemos também aos colaboradores das fontes Scheherazade New (SIL Global), Sofia Sans (Sofia Sans Project Authors), me-Quran (Meor Ridzuan), a fonte uthmani KFGQPC e Amiri Quran (Amiri Quran Project Authors). Surah Name V1 é distribuída via [Quran.ws](https://fonts.quran.ws/fonts/surah-name-v1/), cujo catálogo identifica sua licença como KFGQPC (King Fahd Glorious Quran Printing Complex). O estúdio utiliza ainda as fontes Noto (Noto Project Authors e Adobe para CJK), Lateef (SIL Global), Cormorant Upright (Christian Thalmann e Cormorant Project Authors) e Dancing Script (Dancing Script Project Authors). O diretório de fontes do estúdio contém os avisos originais da SIL Open Font License; o reconhecimento não implica direitos de redistribuição irrestritos.
+
+Textos corânicos, traduções, tafsir, gravações e outros recursos de terceiros permanecem associados às suas respectivas fontes e titulares de direitos. Créditos específicos de cada edição e outros agradecimentos estão na documentação do aplicativo. Não se pressupõe endosso ou afiliação formal com essas organizações.
 
 ## Apoie Quran Web3
 
-O apoio é totalmente voluntário. Ler, aprender, criar e gerenciar dados não exige conta nem contribuição. Após a publicação de um snapshot, quem quiser ajudar pode fixar seu CID raiz no próprio nó IPFS. A disponibilidade depende dos pares que guardam e servem os arquivos; a hospedagem compartilhada usa armazenamento e largura de banda deles. Consulte o site oficial para obter o CID e as instruções quando disponíveis.
-
-[Site oficial](https://quranweb3.org/pt/#co-hosting)
+O apoio é totalmente voluntário. Ler, aprender, criar imagens e gerenciar dados pessoais não exige conta ou contribuição. Quando um snapshot do aplicativo for publicado, quem optar por ajudar na hospedagem compartilhada via IPFS poderá usar o CID raiz e as orientações no [site oficial](https://quranweb3.org/#co-hosting).
 
 ## Onde encontrar o projeto
 
-[GitHub](https://github.com/quran-web3) · [LinkedIn](https://www.linkedin.com/in/quran-web3/) · [Site oficial](https://quranweb3.org/pt/) · [Blog](https://quranweb3.org/pt/blog/) · [Site anterior](https://quran-web3.github.io/)
+| | |
+| --- | --- |
+| **GitHub** | [github.com/quran-web3](https://github.com/quran-web3) — presença de desenvolvimento e histórico do projeto |
+| **LinkedIn** | [linkedin.com/in/quran-web3](https://www.linkedin.com/in/quran-web3/) — atualizações do projeto |
+| **Site** | [quranweb3.org](https://quranweb3.org/) — site oficial multilíngue do projeto |
+| **Blog** | [quranweb3.org/blog/](https://quranweb3.org/blog/) — artigos e diário de desenvolvimento |
+| **Site anterior** | [quran-web3.github.io](https://quran-web3.github.io/) — endereço histórico do projeto |
 
 ---
 
@@ -229,3 +268,4 @@ Que Allah mantenha sinceras as minhas intenções, torne benéficos os meus esfo
 **Alhamdulillah.**
 
 </div>
+

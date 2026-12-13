@@ -1,186 +1,223 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../assets/profile/logo-dark.png">
-  <img src="../logo.png" alt="Quran Web3" width="320">
-</picture>
+<p align="center">
+  <img src="https://github.com/quran-web3/quran-web3/blob/main/logo.png" alt="Quran Web3" width="320" />
+</p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../assets/profile/bismillah-dark.png">
-  <img src="../bismillah.png" alt="Bismillahirrahmanirrahim" width="480">
-</picture>
-
-[English](../README.md) · [Bahasa Indonesia](README.id.md) · [Français](README.fr.md) · [Español](README.es.md) · [Русский](README.ru.md) · [Português](README.pt.md)  
-**Deutsch** · [简体中文](README.zh.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md)
+<p align="center">
+  <img src="https://github.com/quran-web3/quran-web3/blob/main/bismillah.png" alt="Bismillahirrahmanirrahim" width="520" />
+</p>
 
 ### Persönlich, ohne Profil.<br />Privat, ohne Konto.
 
 **Privat • Persönlich • Für Beständigkeit geschaffen**
 
-Quran Web3 ist ein unabhängiges Projekt zum Lesen, Hören und Entdecken des Korans im Browser.
+Ein unabhängiges Projekt zum Lesen und Lernen des Korans.<br />
+Aus Neugier entstanden, Schritt für Schritt gewachsen.
 
-*Aus Neugier entstanden, Schritt für Schritt gewachsen.*
+<p>
+  <img alt="Project status: preparing v1.0" src="https://img.shields.io/badge/Status-Preparing%20v1.0-1f7a4a?style=flat-square" />
+  <img alt="Since 2023" src="https://img.shields.io/badge/Since-2023-304057?style=flat-square" />
+  <img alt="Independent project" src="https://img.shields.io/badge/Project-Independent-304057?style=flat-square" />
+  <br />
+  <img alt="12 interface languages" src="https://img.shields.io/badge/Languages-12-535fd7?style=flat-square" />
+  <img alt="Vanilla JavaScript" src="https://img.shields.io/badge/Frontend-Vanilla%20JS-535fd7?style=flat-square" />
+  <img alt="IPFS delivery planned" src="https://img.shields.io/badge/Delivery-IPFS%20planned-8c522d?style=flat-square" />
+</p>
 
-**In Vorbereitung v1.0**
+**[Offizielle Website](https://quranweb3.org/)** · **[Blog](https://quranweb3.org/blog/)** · **[Entwicklungstagebuch](https://quranweb3.org/blog/category/development-journal/)** · **[LinkedIn](https://www.linkedin.com/in/quran-web3/)**
 
-[Offizielle Website](https://quranweb3.org/de/) · [Blog](https://quranweb3.org/de/blog/) · [Entwicklungstagebuch](https://quranweb3.org/de/blog/category/development-journal/) · [LinkedIn](https://www.linkedin.com/in/quran-web3/)
+[English](../README.md) · [Bahasa Indonesia](README.id.md) · [Français](README.fr.md) · [Español](README.es.md) · [Русский](README.ru.md) · [Português](README.pt.md) · **Deutsch** · [简体中文](README.zh.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md)
+
+[Das Projekt](#qw3-project) · [Das Leseerlebnis](#qw3-experience) · [Sprachen](#qw3-languages) · [Architektur](#qw3-architecture) · [Die Entwicklungsgeschichte](#qw3-journey)
 
 </div>
 
 ---
 
+<a name="qw3-project"></a>
+
 ## Das Projekt
 
-Quran Web3 begann 2023 als persönliches Experiment zum Publizieren im Web. Daraus wurde ein Projekt rund ums tägliche Koranlesen und die Frage, wie man leicht wieder zur eigenen Lesestelle findet.
+Quran Web3 begann 2023 als persönliches Experiment mit Webpublikationen und dezentraler Technologie. Irgendwann wurde daraus eine Koranwebsite, die ich wirklich selbst nutzen wollte.
 
-Quran Web3 nutzt eine eigenständige Webarchitektur und ist für die Verbreitung über IPFS konzipiert. Im Mittelpunkt soll der Koran stehen, nicht die Technik.
+Heute verbindet das Projekt Lesen, Rezitation, Übersetzung, Reflexion, erste Lernschritte, persönliche Leseroutinen und ein wenig Raum für Kreativität — ohne ein Konto oder persönliches Profil vorauszusetzen.
 
-> Die offizielle Website und der Blog sind seit 30. November 2026 online. Funktionsumfang und Design der App v1.0 wurden am 13. Dezember 2026 festgelegt (Feature & Design Lock). Die erste offizielle Veröffentlichung wird vorbereitet. Die folgende Beschreibung betrifft den festgelegten Funktionsumfang, nicht abgeschlossene Produktionstests. Frühere Demos können abweichen.
+Das Ziel ist einfach: Menschen dabei zu helfen, den Koran zu öffnen, zu erkunden und zu ihm zurückzukehren, wann immer sie ihn brauchen. Technologie soll dieses Ziel unterstützen, nicht im Mittelpunkt stehen.
 
-| **6.236** | **114** | **604** | **12** |
+> **Veröffentlichungsstatus:** Die offizielle mehrsprachige Website und der Blog wurden am 30. November 2026 veröffentlicht. Funktionsumfang und Design der Koran-Webanwendung v1.0 wurden am 13. Dezember 2026 festgelegt (Feature & Design Lock); die erste offizielle Produktionsveröffentlichung wird vorbereitet. Audiointegration, Überprüfung der Rezitationen, unabhängiges Audit, Prüfung des Produktionsbuilds, IPFS-Verifizierung und MASTER Integrity Lock stehen noch aus. Die folgenden Funktionen entsprechen dem festgelegten Umfang von v1.0; sie sind keine Aussage über abgeschlossene Produktionstests oder eine offizielle Veröffentlichung der Anwendung. Frühere öffentliche Demos enthalten sie möglicherweise nicht.
+
+<div align="center">
+
+| **6,236** | **114** | **604** | **12** |
 | :---: | :---: | :---: | :---: |
 | Verse | Suren | Mushaf-Seiten | Oberflächensprachen |
 
+</div>
+
+<a name="qw3-experience"></a>
+
 ## Das Leseerlebnis
 
-### Die Koran-Leseapp
+### 📖 Lesen und verstehen
 
-Lies nach Mushaf-Seite oder Sure.
+| Funktion | Was du tun kannst |
+| --- | --- |
+| **Koran-Reader** | Nach Mushaf-Seite oder Sure lesen, zu Seite, Sure, Juz oder Vers wechseln und eine Lesestelle suchen. |
+| **Arabische Darstellung** | Standardtext in Uthmani-Schrift, farbcodierten Tajwid oder die Wort-für-Wort-Ansicht wählen. |
+| **Übersetzungen und Tafsir** | Eine Übersetzungsausgabe wählen, verfügbare Fußnoten erkunden und den Tafsir Al-Mukhtasar lesen. |
+| **Rezitation** | Koranrezitationen anhören, einen bevorzugten Rezitator wählen und Verse zum konzentrierten Üben wiederholen. |
+| **Leseeinstellungen** | Textgrößen anpassen, Hell, Dunkel oder Sepia wählen und die Übersetzung ausblenden, um nur Arabisch zu lesen. |
 
-<p align="center">
-  <img src="../assets/profile/reader-illustration.png" alt="Die Koran-Leseapp" width="360">
-</p>
+### 🗓️ Lesen zur Gewohnheit machen
 
-- **Mushaf-Seitenansicht** — Lies den Koran nach der vertrauten Seiteneinteilung des 604-seitigen Mushafs. Bei Bedarf kannst du direkt zu einem Vers springen.
-- **Navigation und Suche** — Wechsle zwischen Seiten, Suren, Dschuz und einzelnen Versen oder finde eine Koranstelle über die Suche.
-- **Rezitation und Verswiederholung** — Höre dir die verfügbaren Rezitationen an und spiele einzelne Verse in deinem Tempo erneut ab.
-- **Übersetzungen und Wortbedeutungen** — Lies verfügbare Übersetzungen und sieh dir die Bedeutung einzelner Wörter neben dem arabischen Text an.
-- **Tadschwid-Anzeige** — Farbmarkierungen weisen auf Regeln der Rezitation hin. Wenn du dabei Unterstützung brauchst, wende dich an eine qualifizierte Lehrkraft.
-- **Tafsir Al-Mukhtasar** — Lies die kurzen Erläuterungen von Al-Mukhtasar, um einen Vers in seinem Zusammenhang besser zu verstehen.
+**Koran in einem Jahr** — Ein persönlicher Leseweg in 365 Abschnitten. Dein digitales Lesezeichen rückt erst weiter, wenn du den Abschnitt an seiner Position als abgeschlossen markierst. Stöbere in beliebigen Abschnitten oder lies sie erneut, ohne das Lesezeichen zu verschieben. Der Kalender dient als Orientierung, nicht als Einschränkung.
 
-Wähle einen Rezitator, öffne verfügbare Übersetzungsanmerkungen und passe die Schriftgröße des arabischen Textes und der Übersetzung an. Wechsle zwischen standardmäßigem uthmanischem Text, farbigen Tadschwid-Hinweisen und Wort-für-Wort-Lesen. Blende die Übersetzung aus, wenn du nur Arabisch lesen möchtest. Wähle Hell, Dunkel oder Sepia.
+**Mit dem Lesen beginnen / Weiterlesen** — Beginne zu lesen oder kehre zu deiner zuletzt gespeicherten Lesestelle zurück.
 
-### Eine Lesegewohnheit, die in deinen Alltag passt.
+**Vers des Tages** — Eine kleine Einladung, den Koran zu öffnen, mit einem direkten Link zum ausgewählten Vers in seinem Kontext.
 
-**Mit dem Lesen beginnen / Weiterlesen** — Beginne zu lesen oder setze deine Lektüre dort fort, wo du zuletzt aufgehört hast.
+### 🌿 Finden Sie Ihren inneren Frieden
 
-**Vers des Tages** — Nimm dir jeden Tag etwas Zeit zum Lesen. Entdecke in Quran Web3 einen ausgewählten Vers und lies ihn im zugehörigen Abschnitt.
+Erkunde ausgewählte Koranverse in acht Themenbereichen: Ängste & Sorgen, Traurigkeit & Kummer, Geduld & Prüfung, Dankbarkeit & Freude, Wut & Vergebung, Hoffnung & Vertrauen, Frieden & Gelassenheit, Einsamkeit & Hilfe suchen. Lies jeden ausgewählten Vers im Zusammenhang mit den ihn umgebenden Versen, um seinen Kontext besser zu verstehen.
 
-### Koran in einem Jahr
+### 🎨 Studio für Versbilder
 
-Lies den Koran in 365 Abschnitten. Dein digitales Lesezeichen rückt erst weiter, wenn du den Abschnitt am Lesezeichen als gelesen markierst. Der Kalender dient zur Orientierung, nicht als Vorgabe.
+Gestalte Bilder mit Koranversen für persönliche Reflexion, Bildung und zum Teilen. Beginne mit einem ausgewählten Vers in „Finden Sie Ihren inneren Frieden“ oder wähle einen Vers direkt im Mushaf-Seitenmodus des Readers.
 
-Lies beliebige Abschnitte erneut, ohne dein digitales Lesezeichen zu verschieben.
+- 40 integrierte Hintergründe: 20 moderne und 20 klassische, mit der Möglichkeit, eigene zu verwenden.
+- Sechs arabische Schriftarten und vier für die Übersetzung; anpassbarer arabischer Text, Übersetzung und Versreferenz sowie ein optionales Quran Web3-Wasserzeichen.
+- Quadratische Bilder, Hoch- und Querformate sowie individuelle Größen, mit PNG-Export und optional transparentem Hintergrund.
+- Speichere bearbeitbare Projekte und öffne sie erneut zur Überarbeitung über **Meine Galerie** in **Meine Daten**. Für den PNG-Export muss kein Projekt gespeichert werden.
 
-### Finden Sie Ihren inneren Frieden
+Der Editor funktioniert im Browser. Bildverarbeitung und eigene Hintergründe bleiben auf deinem Gerät; gespeicherte Projekte liegen lokal in IndexedDB. Wähle passende Hintergründe und gehe respektvoll mit dem Korantext und seiner Referenz um.
 
-Denk über ausgewählte Verse zu acht Themen rund um Gefühle nach, darunter Geduld, Dankbarkeit, Hoffnung und Frieden. Lies jeden Vers auch im Zusammenhang.
+### 🔤 Arabisch lesen lernen
 
-Ängste & Sorgen · Traurigkeit & Kummer · Geduld & Prüfung · Dankbarkeit & Freude · Wut & Vergebung · Hoffnung & Vertrauen · Frieden & Gelassenheit · Einsamkeit & Hilfe suchen
+Ein eigenständiges Modul für Anfänger mit sechs Stufen und 36 Lektionen, beginnend mit Buchstaben und Vokalzeichen bis hin zu Wörtern und Sätzen. Übe in deinem eigenen Tempo; dein Lernfortschritt wird lokal gespeichert.
 
-<p align="center">
-  <img src="../assets/profile/solace-patience.svg" alt="Geduld &amp; Prüfung" width="104">
-  <img src="../assets/profile/solace-hope.svg" alt="Hoffnung &amp; Vertrauen" width="104">
-  <img src="../assets/profile/solace-peace.svg" alt="Frieden &amp; Gelassenheit" width="104">
-</p>
+Audiobeispiele werden mit synthetisierten Stimmen vorbereitet und vor der Integration in die erste Version manuell auf Klarheit und Aussprache überprüft. Das Modul vermittelt Grundlagen des Lesens vokalisierter arabischer Schrift und ausgewählter Mushaf-Zeichen, keinen vollständigen Koranrezitations- oder Tajwid-Kurs. Qualifizierte Lehrkräfte bleiben für das Erlernen korrekter Rezitation unverzichtbar.
 
-### Studio für Versbilder
+### 🔖 Gestalte dein eigenes Leseerlebnis
 
-Gestalte Versbilder zum Nachdenken, Lernen und Teilen. Beginne mit einem ausgewählten Vers oder wähle ihn direkt im Seitenmodus des Mushafs. Nutze 40 integrierte Hintergründe (20 moderne und 20 klassische), deinen eigenen Hintergrund oder eine transparente Fläche. Wähle aus 6 arabischen Schriften und 4 Schriften für die Übersetzung. Passe Text, Übersetzung und Versangabe an; ein Quran Web3-Wasserzeichen ist optional. Exportiere PNG im Quadrat-, Hoch-, Quer- oder Wunschformat, auch ohne Projektspeicherung. Speichere bearbeitbare Entwürfe in „Meine Galerie“, um später daran weiterzuarbeiten. Eigene Hintergründe und die Bildverarbeitung bleiben auf deinem Gerät. Gehe respektvoll mit Korantext und Versangabe um.
+**Meine Daten** vereint Lesezeichen, persönliche Notizen, „Zuletzt Gelesen“ (bis zu neun Einträge), Lese- und Lernfortschritt, Einstellungen und **Meine Galerie**. **Sichern und wiederherstellen** bietet getrennte Sicherungen unterstützter persönlicher Daten und gespeicherter Bildprojekte, ohne Konto.
 
-<p align="center">
-  <img src="../assets/profile/studio-modern.webp" alt="Studio für Versbilder · 01" width="168">
-  <img src="../assets/profile/studio-classic.png" alt="Studio für Versbilder · 02" width="168">
-</p>
+| Dein Leseerlebnis | Deine persönlichen Daten |
+| --- | --- |
+| Kein Konto erforderlich | Speicherung in deinem Browser |
+| Lese- und Lernfortschritt, Lesezeichen, Notizen und Einstellungen | Unterstützte persönliche Daten mit einer JSON-Sicherung exportieren und wiederherstellen |
+| Bearbeitbare Entwürfe in Meine Galerie | Lokal in IndexedDB gespeichert; getrennte ZIP-Sicherung und Wiederherstellung |
+| Drei visuelle Designs | Keine zentrale Kontodatenbank für persönliche Lesedaten oder gespeicherte Entwürfe |
 
-### Arabisch lesen lernen
+Der Browserspeicher ist an den Browser und die Websiteadresse gebunden. Sichere unterstützte persönliche Daten und Galerieprojekte, bevor du Websitedaten löschst oder Browser oder Domain wechselst. Eine JSON-Sicherung persönlicher Daten enthält die Galerie nicht; bewahre die ZIP-Sicherung getrennt auf. Halte deine Sicherungsdateien privat und stelle nur vertrauenswürdige Sicherungen wieder her.
 
-Das eigens entwickelte Anfängermodul umfasst 6 Stufen und 36 Lektionen. Der Lernfortschritt wird lokal gespeichert. Es vermittelt das Lesen vokalisierten Arabischs und ausgewählter Mushaf-Zeichen, keinen vollständigen Rezitations- oder Tadschwid-Kurs. Für die korrekte Rezitation bleibt eine qualifizierte Lehrperson unverzichtbar.
+Die Anwendung betreibt keine zentrale Kontodatenbank für persönliche Lesedaten. Hostinganbieter, IPFS-Gateways und andere Infrastrukturdienste können jedoch übliche technische Anfrageinformationen unabhängig verarbeiten.
 
-<p align="center">
-  <img src="../assets/profile/learn-level-1.svg" alt="Arabisch lesen lernen · 1" width="90">
-  <img src="../assets/profile/learn-level-6.svg" alt="Arabisch lesen lernen · 6" width="90">
-</p>
-
-Synthetisch erzeugte Hörbeispiele werden vorbereitet und vor der Integration in die erste Version manuell auf Verständlichkeit und Aussprache geprüft.
-
-## Datenschutz und persönliche Daten
-
-Nutze die wichtigsten Lesehilfen, ohne ein Konto zu erstellen.
-
-**Meine Daten** — Verwalte „Lesezeichen“, „Notizen“, „Zuletzt Gelesen“ (bis zu 9 Einträge), Lese- und Lernfortschritt, Einstellungen und bearbeitbare Projekte in „Meine Galerie“. Galerieprojekte liegen lokal in IndexedDB. Mit „Sichern und wiederherstellen“ lassen sich unterstützte persönliche Daten als JSON und Galerieprojekte in einem separaten ZIP-Archiv sichern und wiederherstellen. Für PNG-Exporte muss kein Projekt gespeichert werden.
-
-Der Speicher ist an den Browser und die Website-Adresse gebunden. Beim Löschen von Websitedaten können Fortschritte und Projekte verloren gehen. Bewahre beide Sicherungen vor einem Browser-, Geräte- oder Domainwechsel auf, halte sie privat und stelle nur vertrauenswürdige Dateien wieder her. Es gibt keine zentrale Kontodatenbank für Lesedaten oder Galerieprojekte. Hosting- und Gateway-Anbieter können jedoch unabhängig davon übliche technische Anfragedaten verarbeiten.
+<a name="qw3-languages"></a>
 
 ## Sprachen
 
-|  |  |  |
-| --- | --- | --- |
-| [English](../README.md) | [Bahasa Indonesia](README.id.md) | [Français](README.fr.md) |
-| [Español](README.es.md) | [Русский](README.ru.md) | [Português](README.pt.md) |
-| **Deutsch** | [简体中文](README.zh.md) | [日本語](README.ja.md) |
-| [한국어](README.ko.md) | [हिन्दी](README.hi.md) | [বাংলা](README.bn.md) |
+Die Benutzeroberfläche ist in zwölf Sprachen verfügbar; Englisch dient als Ausgangssprache für die Lokalisierung.
 
-Die Oberflächensprachen sind von der Verfügbarkeit von Koranübersetzungen, Tafsir, Wort-für-Wort-Ressourcen, Rezitatoren und Lerninhalten getrennt. Englisch ist die redaktionelle Referenz.
+| | | |
+| --- | --- | --- |
+| [English (`en`)](../README.md) | [Bahasa Indonesia (`id`)](README.id.md) | [Français (`fr`)](README.fr.md) |
+| [Español (`es`)](README.es.md) | [Русский (`ru`)](README.ru.md) | [Português (`pt`)](README.pt.md) |
+| **Deutsch (`de`)** | [简体中文 (`zh`)](README.zh.md) | [日本語 (`ja`)](README.ja.md) |
+| [한국어 (`ko`)](README.ko.md) | [हिन्दी (`hi`)](README.hi.md) | [বাংলা (`bn`)](README.bn.md) |
+
+Die Lokalisierung der Oberfläche ist unabhängig von der Verfügbarkeit von Koranausgaben in Übersetzung, Wort-für-Wort-Ressourcen, Rezitatoren und Lerninhalten.
+
+<a name="qw3-architecture"></a>
 
 ## Architektur
 
-Koranressourcen, Schriften und Anwendungsdateien werden gemeinsam vorbereitet und gebündelt. Die grundlegenden Lesefunktionen sind nicht auf externe APIs oder CDNs angewiesen.
+### Eine statische Anwendung mit unabhängig aufbereiteten Daten
 
-Das Frontend besteht aus statischem HTML, CSS und reinem JavaScript. Eine lokale Python-Datenpipeline bereitet Koranressourcen getrennt auf: Frühere Versionen nutzten Quran.com-APIs, die aktuelle Pipeline nutzt QUL, QuranEnc und EveryAyah. JSON, Schriften und Bibliotheken sind lokal enthalten. Der Reader lädt relevante Hizb- oder Rub-Abschnitte und ausgewählte Übersetzungen statt der gesamten Bibliothek. Website und Blog nutzen Jekyll, GitHub und Cloudflare Pages. Persönliche Daten und Projekte speichert die App im Browser und in IndexedDB.
+Quran Web3 nutzt gewöhnliche Webtechnologien: HTML, CSS, Vanilla JavaScript und unabhängig aufbereitete statische Daten. Python-Skripte bereiten Lesedaten getrennt vom Frontend vor.
 
-## Dezentrale Verteilung
+Frühere Versionen waren von den APIs von Quran.com abhängig. Die aktuelle Datenpipeline bereitet die zentralen Leseressourcen anhand von QUL, QuranEnc und EveryAyah vor. Diese Ressourcen bleiben ihren jeweiligen Mitwirkenden und Rechteinhabern zugeordnet.
 
-Die Website stellt das Projekt vor und beherbergt den Blog; die eigenständige Web-App dient zum Lesen, Nachdenken, Gestalten und Lernen. Die frühere Vorschauadresse quranweb3.pages.dev leitet zur offiziellen Website weiter. Die Produktionsadresse der App lautet `app.quranweb3.org` (geplant).
+Koranressourcen, Schriftarten und Bibliotheken werden mit der Anwendung gebündelt. Ihre Kernfunktionen sind darauf ausgelegt, ohne laufende externe APIs, externe CDNs oder zentrale Kontodienste auszukommen.
 
-- [Offizielle Website](https://quranweb3.org/de/) · [Blog](https://quranweb3.org/de/blog/)
-- Koran öffnen: `app.quranweb3.org` (geplant)
-- Frühere Vorschauadresse: `quranweb3.pages.dev`
-- Optionaler Web3-Zugang: `quranweb3.unstoppable`
+Die Anwendung ist für inhaltsadressierte Verteilung über IPFS konzipiert, sodass jede veröffentlichte Version anhand ihres eigenen Content Identifier (CID) identifiziert werden kann.
 
-Jede veröffentlichte IPFS-Version kann eine eigene Inhaltskennung (CID) haben. Die Verfügbarkeit hängt von gepflegten Kopien, Pinning und funktionierenden Gateways ab, nicht allein von der CID. Eine statische Architektur ermöglicht nicht automatisch einen ersten Besuch ohne Netzwerk. Der optionale Zugang quranweb3.unstoppable benötigt eine passende Konfiguration und kompatible Browser oder Gateways.
+| Ebene | Ansatz |
+| --- | --- |
+| **Frontend** | Statisches HTML, CSS, Vanilla JavaScript |
+| **Inhaltsaufbereitung** | Offline-Datenpipeline mit Python |
+| **Leseressourcen** | Lokal gebündelte JSON-Dateien und statische Ressourcen |
+| **Schriftarten und Bibliotheken** | Eigenständige Anwendungsressourcen |
+| **Datenladen** | Ausgewählte Übersetzungsausgaben und relevante Hizb- oder Rub-Abschnitte nach Bedarf des Readers |
+| **Persönliche Daten** | Browserspeicher mit JSON-Sicherung und Wiederherstellung |
+| **Meine Galerie** | Lokales IndexedDB mit separater ZIP-Sicherung und Wiederherstellung |
+| **Bilderstellung** | Verarbeitung auf dem Gerät und PNG-Export |
+| **Projektwebsite und Blog** | Jekyll, GitHub, Cloudflare Pages · [quranweb3.org](https://quranweb3.org/) |
+| **Anwendungsverteilung** | Geplante inhaltsadressierte IPFS-Versionen |
 
+Eine große Bibliothek muss nicht bei jedem Besuch einen großen Download bedeuten. Der Reader ist darauf ausgelegt, relevante Datenteile statt der gesamten Sammlung auf einmal anzufordern.
+
+### Zwei Websites, ein Projekt
+
+```text
+                                         Quran Web3
+                                             │
+                     ┌───────────────────────┴───────────────────────┐
+                     │                                               │
+               Projektwebsite                                Koran-Webanwendung
+               quranweb3.org                                 app.quranweb3.org
+              Cloudflare Pages                                 IPFS (geplant)
+                     │                                               │
+            Projekt kennenlernen                  Lesen · Nachdenken · Gestalten · Lernen
+            Entwicklungstagebuch                       Persönliches Lesen und Galerie
+                                                                     │
+                                                              Browserspeicher
+                                                         JSON- und ZIP-Sicherungen
+```
+
+| Ziel | Aufgabe | Aktueller Status |
+| --- | --- | --- |
+| [quranweb3.org](https://quranweb3.org/) | Offizielle mehrsprachige Projektwebsite und Blog | Online seit dem 30. November 2026 |
+| `quranweb3.pages.dev` | Frühere Vorschauadresse | Leitet zur offiziellen Website weiter |
+| `app.quranweb3.org` | Offizielle Koran-Webanwendung | Geplante Produktionsdomain |
+| `quranweb3.unstoppable` | Optionaler Web3-Zugang | Gateway- oder Browserunterstützung und Einrichtung erforderlich |
+
+IPFS ist Teil des vorgesehenen Verteilungsansatzes, aber kein Versprechen, dass die Anwendung ohne gepflegte Kopien, Pinning oder funktionierende Gateways erreichbar bleibt. Eine statische Architektur allein ermöglicht auch keinen ersten Besuch ohne Netzwerkverbindung.
+
+<a name="qw3-journey"></a>
 
 ## Die Entwicklungsgeschichte
 
-*Aus Neugier entstanden, Schritt für Schritt gewachsen.*
+**Seit 2023. Immer noch neugierig.**
 
-**Alles begann mit Neugier.** — Ich wollte herausfinden, was sich im dezentralen Web bauen lässt. Aus dem kleinen Experiment wurde Quran Web3.
+Es begann mit Experimenten rund um Webpublikationen, IPFS, Web3-Domains und sogar einigen frühen NFT-Ideen. Mit der Zeit rückte der Koran selbst in den Mittelpunkt, und das Projekt entwickelte sich zu einem Koran-Reader, einem Jahresleseplan, Reflexionswerkzeugen, einem Studio für Versbilder und Lektionen zum Lesen arabischer Schrift.
 
-**Auch eine NFT-Phase gab es.** — Zu den frühen Experimenten gehörten Ideen rund um NFTs. Schließlich rückte der Koran selbst in den Mittelpunkt.
+Einige Momente aus dem Entwicklungstagebuch:
 
-**Aus einem Python-Skript wurden viele.** — Die Daten offline aufzubereiten klang erst einmal einfach. Dann kamen Übersetzungen, Fußnoten, Metadaten, Tadschwid und eine ganze Reihe weiterer Skripte dazu.
+| Meilenstein | Die kleine Geschichte dahinter |
+| --- | --- |
+| **Alles begann mit Neugier.** | Ein kleines Experiment mit dezentraler Veröffentlichung wurde zu einer Koranwebsite. |
+| **Aus einem Python-Skript wurden viele.** | Der Abschied von der Abhängigkeit von Live-APIs erforderte letztlich eine ganze Menge Datenaufbereitung. |
+| **Zeit fürs Mikrofon.** | Die ersten synthetischen Stimmen eigneten sich nicht recht für den Arabischunterricht. Nun werden die Audios sorgfältiger produziert und manuell geprüft. |
+| **Der letzte Patch. Schon wieder.** | Offenbar kann ein letzter Patch mehrere eigene letzte Patches haben. |
+| **An einem Freitagnachmittag...** | Nach dem Freitagsgebet habe ich mir Solace angesehen und gedacht: „Ein bisschen leer ist es hier schon.“ Irgendwie ist daraus ein ganzes Bildbearbeitungsprogramm für Solace geworden. |
+| **Vielleicht reicht es jetzt mit neuen Funktionen.** | Als Nächstes gilt es, die verbleibenden Aufgaben zu erledigen und v1.0 vorzubereiten. |
+| **Ein eigenes Zuhause.** | Am 30. November 2026 ging die mehrsprachige Projektwebsite unter quranweb3.org online. |
+| **Aus zwanzig wurden vierzig.** | Der Versbild-Editor wurde zu einem kleinen Gestaltungsstudio mit vierzig modernen und klassischen Hintergründen und Platz für eigene Ideen. |
+| **Ein Lesezeichen, keine Frist.** | Der Jahresleseplan sollte sich nach dem Leser richten, nicht nach dem Kalender. Ein digitales Lesezeichen machte das möglich. |
+| **Persönlich, ohne Profil.** | Nach unzähligen kleinen Entscheidungen ließ sich die Idee hinter Quran Web3 leichter auf den Punkt bringen: persönlich, ohne Profil; privat, ohne Konto. |
+| **Vielleicht bleibt es diesmal wirklich beim Funktionsumfang.** | Noch eine Runde Feinschliff an responsiven Layouts, Typografie, Symbolen und kleinen Details. Die erste Veröffentlichung rückt näher. |
+| **Nur noch eine Kleinigkeit. Schon wieder.** | Aus dem kleinen Bildeditor wurde ein persönlicher Kreativbereich mit mehr Schriftarten, bearbeitbaren Projekten, einer lokalen Galerie und einer eigenen Datensicherung. |
+| **Funktionsumfang und Design stehen fest.** | Am 13. Dezember 2026 wurden Funktionsumfang und Design von v1.0 nach einer weiteren Runde typografischer, redaktioneller und visueller Verbesserungen sowie Quellenangaben festgelegt. Verifizierung, Integrität und Verteilung stehen noch aus. |
 
-**Zeit fürs Mikrofon.** — Die ersten synthetischen Stimmen eigneten sich nicht recht für den Arabischunterricht. Nun werden die Audios sorgfältiger produziert und manuell geprüft.
+Mehr von der Geschichte findet sich in **Hinter Quran Web3** auf der [Projektwebsite](https://quranweb3.org/) und im [Entwicklungstagebuch](https://quranweb3.org/blog/category/development-journal/).
 
-**Der letzte Patch. Schon wieder.** — Mit dem Wort „letzter“ bin ich bei Patches inzwischen vorsichtig. Auf einen letzten Patch folgen anscheinend gern noch ein paar allerletzte.
-
-**An einem Freitagnachmittag...** — Nach dem Freitagsgebet habe ich mir Solace angesehen und gedacht: „Ein bisschen leer ist es hier schon.“ Irgendwie ist daraus ein ganzes Bildbearbeitungsprogramm für Solace geworden.
-
-**Vielleicht reicht es jetzt mit neuen Funktionen.** — Die Leseansicht, den Khatm-Plan, die Lektionen zum Arabischlesen und Solace nutze ich inzwischen selbst richtig gern. Jetzt will ich die offenen Arbeiten abschließen und die erste Veröffentlichung vorbereiten.
-
-**Ein eigenes Zuhause.** — Am 30. November 2026 ging die mehrsprachige Projektwebsite unter quranweb3.org online.
-
-**Aus zwanzig wurden vierzig.** — Der Versbild-Editor wurde zu einem kleinen Gestaltungsstudio mit vierzig modernen und klassischen Hintergründen und Platz für eigene Ideen.
-
-**Ein Lesezeichen, keine Frist.** — Der Jahresleseplan sollte sich nach dem Leser richten, nicht nach dem Kalender. Ein digitales Lesezeichen machte das möglich.
-
-**Persönlich, ohne Profil.** — Nach unzähligen kleinen Entscheidungen ließ sich die Idee hinter Quran Web3 leichter auf den Punkt bringen: persönlich, ohne Profil; privat, ohne Konto.
-
-**Vielleicht bleibt es diesmal wirklich beim Funktionsumfang.** — Noch eine Runde Feinschliff an responsiven Layouts, Typografie, Symbolen und kleinen Details. Die erste Veröffentlichung rückt näher.
-
-**Nur noch eine Kleinigkeit. Schon wieder.** — Aus dem kleinen Bildeditor wurde ein persönlicher Kreativbereich mit mehr Schriftarten, bearbeitbaren Projekten, einer lokalen Galerie und einer eigenen Datensicherung.
-
-**Funktionsumfang und Design stehen fest.** — Nach weiteren Anpassungen von Typografie, Quellenangaben, Texten und visuellen Details wurden Funktionsumfang und Design der v1.0 am 13. Dezember 2026 festgelegt.
-
-[Hinter Quran Web3](https://quranweb3.org/de/#journey) · [Entwicklungstagebuch](https://quranweb3.org/de/blog/category/development-journal/)
-
-## Fahrplan zur Veröffentlichung
+### Der Weg zu v1.0
 
 - [x] Offizielle mehrsprachige Website und Blog starten.
 - [x] Die eigenständige Koran-Datenpipeline umsetzen.
 - [x] Funktionsumfang und Design der v1.0 festlegen.
-- [ ] Die öffentliche Website und Dokumentation aktualisiert bereitstellen.
+- [ ] Die abschließend abgestimmte öffentliche Website und Dokumentation bereitstellen.
 - [ ] Audio für den Lernbereich produzieren, prüfen und integrieren.
 - [ ] Koranrezitationsaufnahmen validieren.
 - [ ] Unabhängiges Anwendungsaudit abschließen.
@@ -188,29 +225,31 @@ Jede veröffentlichte IPFS-Version kann eine eigene Inhaltskennung (CID) haben. 
 - [ ] MASTER Integrity Lock abschließen.
 - [ ] Produktionsdomain aktivieren und erste offizielle Version veröffentlichen.
 
-Markierte Punkte stehen für abgeschlossene Meilensteine, nicht für sämtliche bestandenen Produktionstests.
+Die abgehakten Punkte beschreiben Implementierungsmeilensteine, keine Behauptung, dass alle Produktionstests abgeschlossen sind.
 
 ## Danksagung
 
-Quran Web3 profitiert von der Arbeit von Gelehrten, Koranverlagen, Übersetzern, Rezitatoren, Datenlieferanten und Entwicklern. Herzlichen Dank an folgende Mitwirkende und Ressourcen:
+Quran Web3 profitiert von der Arbeit von Gelehrten, Koranverlagen, Übersetzern, Rezitatoren, Datenbeitragenden und Entwicklern, die Koranressourcen zugänglich machen.
 
-- Quran.com / Quran Foundation; Quranic Universal Library (QUL); QuranEnc; EveryAyah and Quran reciters
-- Tafsir Center for Quranic Studies (Tafsir Al-Mukhtasar); Abul A'la Maududi (Tafhim al-Qur'an); Risan — Quran JSON
-- ScrollReveal; SweetAlert2; dom-to-image; Font Awesome
-- Scheherazade New (SIL Global); Sofia Sans (the Sofia Sans Project Authors); me-Quran (Meor Ridzuan); KFGQPC Uthmanic font (King Fahd Glorious Quran Printing Complex); Surah Name V1 ([Quran.ws](https://fonts.quran.ws/fonts/surah-name-v1/)); Amiri Quran (the Amiri Quran Project Authors)
-- Noto fonts (the Noto Project Authors and Adobe for CJK); Lateef (SIL Global); Cormorant Upright (Christian Thalmann and the Cormorant Project Authors); Dancing Script (the Dancing Script Project Authors)
+Besonderer Dank gilt den Teams und Mitwirkenden von Quran.com und Quran Foundation, QUL (Quranic Universal Library), QuranEnc und EveryAyah, deren Ressourcen und Arbeit das Projekt in verschiedenen Entwicklungsphasen unterstützt haben.
 
-Korantexte, Übersetzungen, Tafsir, Aufnahmen, Schriften und Software Dritter bleiben ihren Urhebern und Rechteinhabern zugeordnet. Surah Name V1 wird über Quran.ws vertrieben; dort ist die Lizenz KFGQPC angegeben. Das Schriftverzeichnis des Studios enthält die ursprünglichen SIL Open Font License-Hinweise; CJK-Teilmengen werden lokal erstellt. Editionsbezogene Angaben und weitere Details stehen in der Anwendungsdokumentation. Die Danksagung bedeutet weder uneingeschränkte Weiterverbreitungsrechte noch eine Empfehlung oder formelle Verbindung.
+Wir danken außerdem den Mitwirkenden an den Schriftarten Scheherazade New (SIL Global), Sofia Sans (Sofia Sans Project Authors), me-Quran (Meor Ridzuan), der KFGQPC-Uthmani-Schrift und Amiri Quran (Amiri Quran Project Authors). Surah Name V1 wird über [Quran.ws](https://fonts.quran.ws/fonts/surah-name-v1/) vertrieben; der Katalog nennt KFGQPC (King Fahd Glorious Quran Printing Complex) als Lizenz. Das Studio verwendet zusätzlich Noto-Schriften (Noto Project Authors und Adobe für CJK), Lateef (SIL Global), Cormorant Upright (Christian Thalmann und Cormorant Project Authors) und Dancing Script (Dancing Script Project Authors). Das mitgelieferte Schriftverzeichnis des Studios enthält die ursprünglichen Hinweise zur SIL Open Font License; die Danksagung impliziert keine uneingeschränkten Weiterverbreitungsrechte.
+
+Korantexte, Übersetzungen, Tafsir, Aufnahmen und andere Ressourcen Dritter bleiben ihren jeweiligen Quellen und Rechteinhabern zugeordnet. Ausgabenspezifische Quellenangaben und weitere Danksagungen stehen in der Anwendungsdokumentation. Eine Unterstützung oder formelle Zugehörigkeit zu diesen Organisationen ist nicht impliziert.
 
 ## Quran Web3 unterstützen
 
-Unterstützung ist freiwillig. Zum Lesen, Lernen, Gestalten und Verwalten persönlicher Daten sind weder Konto noch Beitrag nötig. Sobald ein Snapshot veröffentlicht ist, können Freiwillige dessen Root-CID auf ihrem eigenen IPFS-Knoten pinnen. Die Verfügbarkeit hängt von Peers ab, die Dateien speichern und bereitstellen; gemeinsames Hosting benötigt ihren Speicherplatz und ihre Bandbreite. CID und Anleitung stehen bei Verfügbarkeit auf der offiziellen Website.
-
-[Offizielle Website](https://quranweb3.org/de/#co-hosting)
+Unterstützung ist vollkommen freiwillig. Lesen, Lernen, Bilderstellen und die Verwaltung persönlicher Daten erfordern weder Konto noch Beitrag. Sobald ein Anwendungssnapshot veröffentlicht ist, können Interessierte beim IPFS-Co-Hosting mithilfe der Root-CID und der Anleitung auf der [offiziellen Website](https://quranweb3.org/#co-hosting) helfen.
 
 ## Das Projekt im Netz
 
-[GitHub](https://github.com/quran-web3) · [LinkedIn](https://www.linkedin.com/in/quran-web3/) · [Offizielle Website](https://quranweb3.org/de/) · [Blog](https://quranweb3.org/de/blog/) · [Frühere Website](https://quran-web3.github.io/)
+| | |
+| --- | --- |
+| **GitHub** | [github.com/quran-web3](https://github.com/quran-web3) — Entwicklung und Projektgeschichte |
+| **LinkedIn** | [linkedin.com/in/quran-web3](https://www.linkedin.com/in/quran-web3/) — Projektneuigkeiten |
+| **Website** | [quranweb3.org](https://quranweb3.org/) — offizielle mehrsprachige Projektwebsite |
+| **Blog** | [quranweb3.org/blog/](https://quranweb3.org/blog/) — Artikel und Entwicklungstagebuch |
+| **Frühere Website** | [quran-web3.github.io](https://quran-web3.github.io/) — historische Projektadresse |
 
 ---
 
@@ -229,3 +268,4 @@ Möge Allah meine Absichten aufrichtig halten, meine Bemühungen segensreich mac
 **Alhamdulillah.**
 
 </div>
+
