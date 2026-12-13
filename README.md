@@ -115,10 +115,10 @@ The interface is available in twelve languages, with English as the master langu
 
 | | | |
 | --- | --- | --- |
-| **English (`en`)** | [Bahasa Indonesia (`id`)](languages/README.id.md) | [Français (`fr`)](languages/README.fr.md) |
-| [Español (`es`)](languages/README.es.md) | [Русский (`ru`)](languages/README.ru.md) | [Português (`pt`)](languages/README.pt.md) |
-| [Deutsch (`de`)](languages/README.de.md) | [简体中文 (`zh`)](languages/README.zh.md) | [日本語 (`ja`)](languages/README.ja.md) |
-| [한국어 (`ko`)](languages/README.ko.md) | [हिन्दी (`hi`)](languages/README.hi.md) | [বাংলা (`bn`)](languages/README.bn.md) |
+| English (`en`) | Bahasa Indonesia (`id`) | Français (`fr`) |
+| Español (`es`) | Русский (`ru`) | Português (`pt`) |
+| Deutsch (`de`) | 简体中文 (`zh`) | 日本語 (`ja`) |
+| 한국어 (`ko`) | हिन्दी (`hi`) | বাংলা (`bn`) |
 
 Interface localization is separate from the availability of Quran translation editions, word-by-word resources, reciters, and learning content.
 

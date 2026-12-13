@@ -121,10 +121,10 @@ Quran Web3 শুরু হয়েছিল ২০২৩ সালে ওয�
 
 | | | |
 | --- | --- | --- |
-| [English (`en`)](../README.md) | [Bahasa Indonesia (`id`)](README.id.md) | [Français (`fr`)](README.fr.md) |
-| [Español (`es`)](README.es.md) | [Русский (`ru`)](README.ru.md) | [Português (`pt`)](README.pt.md) |
-| [Deutsch (`de`)](README.de.md) | [简体中文 (`zh`)](README.zh.md) | [日本語 (`ja`)](README.ja.md) |
-| [한국어 (`ko`)](README.ko.md) | [हिन्दी (`hi`)](README.hi.md) | **বাংলা (`bn`)** |
+| English (`en`) | Bahasa Indonesia (`id`) | Français (`fr`) |
+| Español (`es`) | Русский (`ru`) | Português (`pt`) |
+| Deutsch (`de`) | 简体中文 (`zh`) | 日本語 (`ja`) |
+| 한국어 (`ko`) | हिन्दी (`hi`) | বাংলা (`bn`) |
 
 ইন্টারফেসের লোকালাইজেশন কুরআনের অনুবাদ সংস্করণ, শব্দে-শব্দে উপকরণ, কারি ও শিক্ষামূলক কনটেন্টের উপলব্ধতা থেকে পৃথক।
 

@@ -121,10 +121,10 @@ Antarmuka tersedia dalam dua belas bahasa, dengan bahasa Inggris sebagai acuan u
 
 | | | |
 | --- | --- | --- |
-| [English (`en`)](../README.md) | **Bahasa Indonesia (`id`)** | [Français (`fr`)](README.fr.md) |
-| [Español (`es`)](README.es.md) | [Русский (`ru`)](README.ru.md) | [Português (`pt`)](README.pt.md) |
-| [Deutsch (`de`)](README.de.md) | [简体中文 (`zh`)](README.zh.md) | [日本語 (`ja`)](README.ja.md) |
-| [한국어 (`ko`)](README.ko.md) | [हिन्दी (`hi`)](README.hi.md) | [বাংলা (`bn`)](README.bn.md) |
+| English (`en`) | Bahasa Indonesia (`id`) | Français (`fr`) |
+| Español (`es`) | Русский (`ru`) | Português (`pt`) |
+| Deutsch (`de`) | 简体中文 (`zh`) | 日本語 (`ja`) |
+| 한국어 (`ko`) | हिन्दी (`hi`) | বাংলা (`bn`) |
 
 Lokalisasi antarmuka berbeda dari ketersediaan edisi terjemahan Al-Qur’an, sumber makna per kata, qari, dan konten pembelajaran.
 

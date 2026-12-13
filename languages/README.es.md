@@ -121,10 +121,10 @@ La interfaz está disponible en doce idiomas; el inglés es el idioma de referen
 
 | | | |
 | --- | --- | --- |
-| [English (`en`)](../README.md) | [Bahasa Indonesia (`id`)](README.id.md) | [Français (`fr`)](README.fr.md) |
-| **Español (`es`)** | [Русский (`ru`)](README.ru.md) | [Português (`pt`)](README.pt.md) |
-| [Deutsch (`de`)](README.de.md) | [简体中文 (`zh`)](README.zh.md) | [日本語 (`ja`)](README.ja.md) |
-| [한국어 (`ko`)](README.ko.md) | [हिन्दी (`hi`)](README.hi.md) | [বাংলা (`bn`)](README.bn.md) |
+| English (`en`) | Bahasa Indonesia (`id`) | Français (`fr`) |
+| Español (`es`) | Русский (`ru`) | Português (`pt`) |
+| Deutsch (`de`) | 简体中文 (`zh`) | 日本語 (`ja`) |
+| 한국어 (`ko`) | हिन्दी (`hi`) | বাংলা (`bn`) |
 
 La localización de la interfaz es independiente de la disponibilidad de ediciones de traducción del Corán, recursos palabra por palabra, recitadores y contenido de aprendizaje.
 

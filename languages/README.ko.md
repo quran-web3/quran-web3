@@ -121,10 +121,10 @@ Quran Web3는 2023년 웹 퍼블리싱과 탈중앙화 기술을 시험해 보�
 
 | | | |
 | --- | --- | --- |
-| [English (`en`)](../README.md) | [Bahasa Indonesia (`id`)](README.id.md) | [Français (`fr`)](README.fr.md) |
-| [Español (`es`)](README.es.md) | [Русский (`ru`)](README.ru.md) | [Português (`pt`)](README.pt.md) |
-| [Deutsch (`de`)](README.de.md) | [简体中文 (`zh`)](README.zh.md) | [日本語 (`ja`)](README.ja.md) |
-| **한국어 (`ko`)** | [हिन्दी (`hi`)](README.hi.md) | [বাংলা (`bn`)](README.bn.md) |
+| English (`en`) | Bahasa Indonesia (`id`) | Français (`fr`) |
+| Español (`es`) | Русский (`ru`) | Português (`pt`) |
+| Deutsch (`de`) | 简体中文 (`zh`) | 日本語 (`ja`) |
+| 한국어 (`ko`) | हिन्दी (`hi`) | বাংলা (`bn`) |
 
 인터페이스의 현지화와 꾸란 번역판, 단어별 자료, 낭송자 및 학습 콘텐츠의 제공 범위는 별개입니다.
 
