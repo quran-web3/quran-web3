@@ -45,7 +45,7 @@ Hoy reúne lectura, recitación, traducción, reflexión, aprendizaje inicial, r
 
 El objetivo es sencillo: ayudar a las personas a acceder al Corán, explorarlo y volver a él cuando lo necesiten. La tecnología está para apoyar ese propósito, no para ocupar el centro.
 
-> **Estado de lanzamiento:** El sitio web oficial multilingüe y el blog se lanzaron el 30 de noviembre de 2026. Las funciones y el diseño de la aplicación web del Corán v1.0 quedaron cerrados el 13 de diciembre de 2026 (Feature & Design Lock), y se prepara su primer lanzamiento oficial en producción. Quedan pendientes la integración de audio, la validación de recitaciones, la auditoría independiente, las comprobaciones de compilación de producción, la verificación de IPFS y el MASTER Integrity Lock. Las funciones descritas a continuación reflejan el alcance cerrado de v1.0; no afirman que las pruebas de producción hayan terminado ni que la aplicación se haya lanzado oficialmente. Las demostraciones públicas anteriores pueden no incluirlas.
+> **Estado de lanzamiento:** El sitio web oficial multilingüe y el blog se lanzaron el 30 de noviembre de 2026. Las funciones y el diseño de la aplicación web del Corán v1.0 quedaron cerrados el 13 de diciembre de 2026 (Feature & Design Lock). Desde entonces se ha incorporado el «Modo memorización» como mejora adicional y se prepara el primer lanzamiento oficial en producción. Quedan pendientes la integración de audio, la validación de recitaciones, la auditoría independiente, las comprobaciones de compilación de producción, la verificación de IPFS y el MASTER Integrity Lock. Las funciones descritas a continuación reflejan el alcance actual de v1.0; no afirman que las pruebas de producción hayan terminado ni que la aplicación se haya lanzado oficialmente. Las demostraciones públicas anteriores pueden no incluirlas.
 
 <div align="center">
 
@@ -66,7 +66,7 @@ El objetivo es sencillo: ayudar a las personas a acceder al Corán, explorarlo y
 | **Lector del Corán** | Leer por página del mushaf o sura, navegar por página, sura, juz o aleya y buscar un lugar de lectura. |
 | **Visualización en árabe** | Elegir texto uthmani estándar, tajwid con colores o exploración palabra por palabra. |
 | **Traducciones y tafsir** | Elegir una edición de traducción, consultar las notas disponibles y leer el tafsir Al-Mukhtasar. |
-| **Recitación** | Escuchar recitaciones del Corán, elegir tu recitador preferido y repetir aleyas para practicar con atención. |
+| **Recitación y memorización** | Escuchar recitaciones del Corán, elegir tu recitador preferido, repetir las aleyas que elijas y practicar la memorización en modo cine o a pantalla completa. |
 | **Preferencias de lectura** | Ajustar el tamaño de los textos, elegir Claro, Oscuro o Sepia y ocultar la traducción cuando prefieras leer solo el árabe. |
 
 ### 🗓️ Hacer de la lectura un hábito
@@ -209,6 +209,7 @@ Algunos momentos del diario de desarrollo:
 | **Quizá esta vez sí dejemos de añadir funciones.** | Otra ronda de ajustes en los diseños adaptables, la tipografía, los iconos y los pequeños detalles. El primer lanzamiento está cada vez más cerca. |
 | **Una cosita más. Otra vez.** | El pequeño editor de imágenes se convirtió en un espacio creativo personal, con más fuentes, proyectos editables, una galería local y sus propias copias de seguridad. |
 | **Funciones y diseño cerrados.** | El 13 de diciembre de 2026 se cerraron las funciones y el diseño de v1.0 tras otra ronda de ajustes de tipografía, créditos, textos y acabados visuales. Quedan por delante la verificación, la integridad y la distribución. |
+| **Y eso que las funciones ya estaban cerradas.** | Un poco de curiosidad dio lugar a otra idea. Doce horas después, el lector ya tenía un modo de memorización, con modo cine y pantalla completa. Por lo visto, aún no había terminado. |
 
 El resto de la historia está en **Detrás de Quran Web3** en el [sitio del proyecto](https://quranweb3.org/) y en el [Diario de desarrollo](https://quranweb3.org/blog/category/development-journal/).
 

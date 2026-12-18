@@ -45,7 +45,7 @@ Il réunit aujourd’hui lecture, récitation, traduction, réflexion, apprentis
 
 Le but est simple : aider chacun à accéder au Coran, à l’explorer et à y revenir dès qu’il en ressent le besoin. La technologie est là pour servir ce but, non pour en devenir le centre.
 
-> **État de la publication :** Le site officiel multilingue et le blog ont été lancés le 30 novembre 2026. Les fonctionnalités et le design de l’application web du Coran v1.0 ont été arrêtés le 13 décembre 2026 (Feature & Design Lock) ; sa première mise en production officielle est en préparation. L’intégration audio, la validation des récitations, l’audit indépendant, les vérifications du build de production, la vérification IPFS et le MASTER Integrity Lock restent à réaliser. Les fonctionnalités ci-dessous correspondent au périmètre arrêté de la v1.0 ; elles ne signifient ni que les tests de production sont terminés ni que l’application est officiellement publiée. Les démonstrations publiques antérieures peuvent ne pas les inclure.
+> **État de la publication :** Le site officiel multilingue et le blog ont été lancés le 30 novembre 2026. Les fonctionnalités et le design de l’application web du Coran v1.0 ont été arrêtés le 13 décembre 2026 (Feature & Design Lock). Un mode mémorisation a depuis été ajouté pour affiner l’expérience ; la première mise en production officielle est en préparation. L’intégration audio, la validation des récitations, l’audit indépendant, les vérifications du build de production, la vérification IPFS et le MASTER Integrity Lock restent à réaliser. Les fonctionnalités ci-dessous correspondent au périmètre actuel de la v1.0 ; elles ne signifient ni que les tests de production sont terminés ni que l’application est officiellement publiée. Les démonstrations publiques antérieures peuvent ne pas les inclure.
 
 <div align="center">
 
@@ -66,7 +66,7 @@ Le but est simple : aider chacun à accéder au Coran, à l’explorer et à y r
 | **Lecteur du Coran** | Lire par page du moushaf ou par sourate, naviguer par page, sourate, juz ou verset, et rechercher un passage. |
 | **Affichage de l’arabe** | Choisir le texte othmani standard, le tajwid avec code couleur ou l’exploration mot à mot. |
 | **Traductions et tafsir** | Choisir une édition de traduction, consulter les notes disponibles et lire le tafsir Al-Mukhtasar. |
-| **Récitation** | Écouter des récitations du Coran, choisir son récitant préféré et répéter un verset pour s’exercer. |
+| **Récitation et mémorisation** | Écouter des récitations du Coran, choisir son récitant préféré, répéter les versets de son choix et s’entraîner à les mémoriser en mode cinéma ou en plein écran. |
 | **Préférences de lecture** | Ajuster la taille des textes, choisir les thèmes Clair, Sombre ou Sépia, et masquer la traduction pour lire uniquement l’arabe. |
 
 ### 🗓️ Faire de la lecture une habitude
@@ -209,6 +209,7 @@ Quelques moments du journal de développement :
 | **Cette fois, on arrête vraiment d’ajouter des fonctions ?** | Encore un dernier passage sur les mises en page adaptatives, la typographie, les icônes et les petits détails. La première version se rapproche. |
 | **Encore une petite chose.** | Le petit éditeur d’images est devenu un espace créatif personnel, avec davantage de polices, des projets modifiables, une galerie locale et ses propres sauvegardes. |
 | **Fonctionnalités et design arrêtés.** | Le 13 décembre 2026, les fonctionnalités et le design de la v1.0 ont été arrêtés après de nouveaux ajustements typographiques, de crédits, éditoriaux et visuels. La vérification, l’intégrité et la distribution restent à réaliser. |
+| **Et dire que les fonctionnalités étaient figées.** | Un peu de curiosité a fait naître une idée de plus. Douze heures plus tard, le lecteur disposait d’un mode mémorisation, avec un mode cinéma et un affichage plein écran. Apparemment, je n’en avais pas tout à fait fini. |
 
 La suite de cette histoire se trouve dans **Dans les coulisses de Quran Web3** sur le [site du projet](https://quranweb3.org/) et dans le [Journal de développement](https://quranweb3.org/blog/category/development-journal/).
 

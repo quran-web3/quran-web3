@@ -43,7 +43,7 @@ Today, it brings together reading, recitation, translation, reflection, introduc
 
 The aim is simple: to help people access, explore, and return to the Quran whenever they need it. Technology is there to support that purpose, not to become the center of it.
 
-> **Release status:** The official multilingual website and blog launched on November 30, 2026. The Quran web application reached its v1.0 Feature & Design Lock on December 13, 2026 and is being prepared for its first official production release. Audio integration, recitation validation, independent audit, production build checks, IPFS verification and MASTER Integrity Lock remain ahead. The features described below reflect the locked v1.0 feature scope; they are not a claim of completed production testing or an official application release. Earlier public demos may not include them.
+> **Release status:** The official multilingual website and blog launched on November 30, 2026. The Quran web application reached its v1.0 Feature & Design Lock on December 13, 2026. Memorization Mode was added as a further refinement, and the application is being prepared for its first official production release. Audio integration, recitation validation, independent audit, production build checks, IPFS verification and MASTER Integrity Lock remain ahead. The features described below reflect the current v1.0 feature scope; they are not a claim of completed production testing or an official application release. Earlier public demos may not include them.
 
 <div align="center">
 
@@ -62,7 +62,7 @@ The aim is simple: to help people access, explore, and return to the Quran whene
 | **Quran Reader** | Read by mushaf page or surah, navigate by page, surah, juz, or verse, and search for a reading location. |
 | **Arabic display** | Choose standard Uthmani text, color-coded Tajweed, or word-by-word exploration. |
 | **Translations & tafsir** | Choose a translation edition, explore available footnotes, and read Al-Mukhtasar tafsir. |
-| **Recitation** | Listen to Quran recitations, choose a preferred reciter, and use verse repetition for focused practice. |
+| **Recitation & memorization** | Listen to Quran recitations, choose a preferred reciter, repeat selected verses, and practice memorization with dedicated Theater and Fullscreen views. |
 | **Reading preferences** | Adjust text sizes, choose Light, Dark, or Sepia, and hide translations when you prefer to read Arabic alone. |
 
 ### 🗓️ Make reading a habit
@@ -199,6 +199,7 @@ A few moments from the development diary:
 | **Maybe this time, the feature freeze is real.** | One more round of responsive layouts, typography, icons, and small details. The first release is getting closer. |
 | **Just one more thing. Again.** | The little image editor grew into a personal creative workspace, with more typography choices, editable projects, a local gallery and its own backup system. |
 | **Feature & Design Lock.** | On December 13, 2026, v1.0 reached its feature and design lock after another round of typography, attribution, editorial refinements and visual polishing. Verification, integrity and delivery remain ahead. |
+| **So much for the feature lock.** | A little curiosity led to one more idea. Twelve hours later, the reader had a memorization mode, complete with Theater and Fullscreen views. Apparently, I wasn't quite done yet. |
 
 More of the story lives in **Behind Quran Web3** on the [project website](https://quranweb3.org/) and in the [Development Journal](https://quranweb3.org/blog/category/development-journal/).
 

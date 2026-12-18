@@ -45,7 +45,7 @@ Hoje reúne leitura, recitação, tradução, reflexão, aprendizado inicial, h�
 
 O objetivo é simples: ajudar as pessoas a acessar, explorar e voltar ao Alcorão sempre que precisarem. A tecnologia existe para apoiar esse propósito, não para se tornar o centro dele.
 
-> **Status do lançamento:** O site oficial multilíngue e o blog foram lançados em 30 de novembro de 2026. As funcionalidades e o design do aplicativo web do Alcorão v1.0 foram definidos em 13 de dezembro de 2026 (Feature & Design Lock), e seu primeiro lançamento oficial em produção está sendo preparado. Ainda faltam a integração de áudio, a validação das recitações, a auditoria independente, as verificações da compilação de produção, a verificação de IPFS e o MASTER Integrity Lock. As funcionalidades abaixo representam o escopo definido da v1.0; não significam que todos os testes de produção foram concluídos ou que o aplicativo já foi lançado oficialmente. Demonstrações públicas anteriores podem não incluí-las.
+> **Status do lançamento:** O site oficial multilíngue e o blog foram lançados em 30 de novembro de 2026. As funcionalidades e o design do aplicativo web do Alcorão v1.0 foram definidos em 13 de dezembro de 2026 (Feature & Design Lock). Depois disso, o modo memorização foi acrescentado como um refinamento, e o primeiro lançamento oficial em produção está sendo preparado. Ainda faltam a integração de áudio, a validação das recitações, a auditoria independente, as verificações da compilação de produção, a verificação de IPFS e o MASTER Integrity Lock. As funcionalidades abaixo representam o escopo atual da v1.0; não significam que todos os testes de produção foram concluídos ou que o aplicativo já foi lançado oficialmente. Demonstrações públicas anteriores podem não incluí-las.
 
 <div align="center">
 
@@ -66,7 +66,7 @@ O objetivo é simples: ajudar as pessoas a acessar, explorar e voltar ao Alcorã
 | **Leitor do Alcorão** | Ler por página do mushaf ou sura, navegar por página, sura, juz ou versículo e buscar uma posição de leitura. |
 | **Exibição do árabe** | Escolher o texto uthmani padrão, tajwid com cores ou exploração palavra por palavra. |
 | **Traduções e tafsir** | Escolher uma edição de tradução, explorar as notas de rodapé disponíveis e ler o tafsir Al-Mukhtasar. |
-| **Recitação** | Ouvir recitações do Alcorão, escolher seu recitador preferido e repetir versículos para uma prática mais focada. |
+| **Recitação e memorização** | Ouvir recitações do Alcorão, escolher seu recitador preferido, repetir os versículos selecionados e praticar a memorização em modo cinema ou em tela cheia. |
 | **Preferências de leitura** | Ajustar o tamanho dos textos, escolher Claro, Escuro ou Sépia e ocultar a tradução quando preferir ler apenas o árabe. |
 
 ### 🗓️ Transforme a leitura em hábito
@@ -209,6 +209,7 @@ Alguns momentos do diário de desenvolvimento:
 | **Talvez desta vez a gente pare mesmo de acrescentar funções.** | Mais uma rodada de ajustes nos layouts responsivos, na tipografia, nos ícones e nos pequenos detalhes. O primeiro lançamento está mais perto. |
 | **Só mais uma coisinha. De novo.** | O pequeno editor de imagens virou um espaço criativo pessoal, com mais fontes, projetos editáveis, uma galeria local e seu próprio sistema de backup. |
 | **Funcionalidades e design definidos.** | Em 13 de dezembro de 2026, as funcionalidades e o design da v1.0 foram definidos após outra rodada de ajustes tipográficos, créditos, textos e acabamento visual. A verificação, a integridade e a distribuição ainda estão por vir. |
+| **E dizem que as funcionalidades estavam definidas.** | Um pouco de curiosidade trouxe mais uma ideia. Doze horas depois, o leitor já tinha um modo de memorização, com modo cinema e tela cheia. Pelo visto, eu ainda não tinha terminado. |
 
 O restante da história está em **Por trás do Quran Web3** no [site do projeto](https://quranweb3.org/) e no [Diário de desenvolvimento](https://quranweb3.org/blog/category/development-journal/).
 

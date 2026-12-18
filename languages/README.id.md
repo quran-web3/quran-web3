@@ -45,7 +45,7 @@ Kini Quran Web3 memadukan bacaan, tilawah, terjemahan, renungan, pembelajaran da
 
 Tujuannya sederhana: membantu orang mengakses, mendalami, dan kembali membuka Al-Qur’an kapan pun dibutuhkan. Teknologi hadir untuk mendukung tujuan itu, bukan menjadi pusatnya.
 
-> **Status rilis:** Website resmi dan blog multibahasa diluncurkan pada 30 November 2026. Aplikasi Al-Qur’an mencapai Feature & Design Lock v1.0 pada 13 Desember 2026 dan sedang dipersiapkan untuk rilis produksi resmi pertama. Integrasi audio, validasi tilawah, audit independen, pemeriksaan build produksi, verifikasi IPFS, dan MASTER Integrity Lock masih menunggu penyelesaian. Fitur di bawah mencerminkan cakupan v1.0 yang telah dikunci, bukan klaim bahwa pengujian produksi telah selesai atau aplikasi sudah resmi dirilis. Demo publik terdahulu mungkin belum memuatnya.
+> **Status rilis:** Website resmi dan blog multibahasa diluncurkan pada 30 November 2026. Aplikasi Al-Qur’an mencapai Feature & Design Lock v1.0 pada 13 Desember 2026. Mode Hafalan kemudian ditambahkan sebagai penyempurnaan, dan aplikasi sedang dipersiapkan untuk rilis produksi resmi pertama. Integrasi audio, validasi tilawah, audit independen, pemeriksaan build produksi, verifikasi IPFS, dan MASTER Integrity Lock masih menunggu penyelesaian. Fitur di bawah mencerminkan cakupan fitur v1.0 terkini, bukan klaim bahwa pengujian produksi telah selesai atau aplikasi sudah resmi dirilis. Demo publik terdahulu mungkin belum memuatnya.
 
 <div align="center">
 
@@ -66,7 +66,7 @@ Tujuannya sederhana: membantu orang mengakses, mendalami, dan kembali membuka Al
 | **Pembaca Al-Qur’an** | Baca berdasarkan halaman mushaf atau surah, navigasikan halaman, surah, juz, atau ayat, serta cari lokasi bacaan. |
 | **Tampilan Arab** | Pilih teks Utsmani standar, tajwid berwarna, atau penelusuran makna per kata. |
 | **Terjemahan & tafsir** | Pilih edisi terjemahan, telusuri catatan kaki yang tersedia, dan baca tafsir Al-Mukhtashar. |
-| **Tilawah** | Dengarkan tilawah Al-Qur’an, pilih qari yang disukai, dan gunakan pengulangan ayat untuk latihan terfokus. |
+| **Tilawah dan hafalan** | Dengarkan tilawah Al-Qur’an, pilih qari yang disukai, ulangi ayat pilihan, dan berlatih menghafal dengan tampilan Mode Bioskop dan Layar Penuh. |
 | **Preferensi membaca** | Sesuaikan ukuran teks, pilih tema Terang, Gelap, atau Sepia, dan sembunyikan terjemahan saat ingin membaca teks Arab saja. |
 
 ### 🗓️ Menjadikan membaca sebagai kebiasaan
@@ -209,6 +209,7 @@ Beberapa momen dari catatan perjalanan pengembangan:
 | **Kayaknya kali ini feature freeze-nya beneran.** | Sekali lagi merapikan tampilan responsif, tipografi, ikon, dan berbagai detail kecil. Rilis pertama semakin dekat. |
 | **Satu tambahan lagi. Lagi-lagi.** | Editor gambar kecil itu berkembang menjadi ruang kreasi personal, dengan lebih banyak font, proyek yang bisa diedit kembali, galeri lokal, dan sistem cadangannya sendiri. |
 | **Fitur dan desain dikunci.** | Pada 13 Desember 2026, fitur dan desain v1.0 dikunci setelah putaran lain penyempurnaan tipografi, atribusi, editorial, dan visual. Verifikasi, integritas, dan distribusi masih menanti. |
+| **Katanya fitur sudah dikunci.** | Sedikit rasa penasaran melahirkan satu gagasan lagi. Dua belas jam kemudian, aplikasi baca sudah punya mode hafalan, lengkap dengan Mode Bioskop dan Layar Penuh. Rupanya, saya belum benar-benar selesai. |
 
 Cerita selengkapnya tersedia di **Di Balik Quran Web3** pada [website proyek](https://quranweb3.org/) dan di [Jurnal Pengembangan](https://quranweb3.org/blog/category/development-journal/).
 
